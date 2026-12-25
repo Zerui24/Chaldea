@@ -1,0 +1,13 @@
+# Keep Godot source and imported files stable across Windows and Linux.
+* text=auto eol=lf
+*.txt -text
+*.zip binary
+*.pak binary
+*.part binary
+*.png binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.ogg binary
+*.otf binary
+*.res binary

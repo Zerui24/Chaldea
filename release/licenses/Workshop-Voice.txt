@@ -1,0 +1,17 @@
+工坊日语语音
+VOICEVOX:四国めたん
+
+本作的工坊台词由 VOICEVOX 合成，采用四国めたん的标准声线。内容为本项目创作，配有中文字幕。游戏在本地播放录音，无需联网或另装语音引擎。本项目未使用原作录音或声优克隆，不代表任何权利人或声优的官方授权或背书。
+
+作品中使用这些合成音频时，须按声库要求标注 VOICEVOX:四国めたん，并遵守下列条款。将合成语音提供给他人使用时，也应要求其遵守对应声库的条款及转授权条件。
+https://zunko.jp/con_ongen_kiyaku.html
+https://voicevox.hiroshiba.jp/term/
+https://github.com/VOICEVOX/voicevox_vvm/blob/0.17.1/TERMS.txt
+
+音声クレジット
+VOICEVOX:四国めたん（ノーマル）
+音声の利用にあたっては、各音声ライブラリの利用規約および VOICEVOX 音声モデル利用規約の許諾内容第3項、第4項に従ってください。
+
+Offline synthesis
+VOICEVOX Core 0.17.1, VOICEVOX VVM 0.17.1, style 2, VOICEVOX ONNX Runtime 1.17.3, Open JTalk dictionary 1.11.
+Only the generated audio is used for playback. Models, synthesis binaries and dictionaries are not bundled with the game.

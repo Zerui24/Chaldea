@@ -1,0 +1,46 @@
+# Editor and build outputs
+.godot/
+.import/
+__pycache__/
+*.pyc
+node_modules/
+build/
+dist/
+*.pck
+*.exe
+*.zip
+*.7z
+*.7z.*
+*.tmp
+*.log
+*.partial
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Per-machine settings, private credentials and save files
+.env
+.env.*
+*.p12
+*.pfx
+*.pem
+*.key
+*.keystore
+export_credentials.cfg
+progress.json
+progress-*.json
+user_data/
+saves/
+
+# Personal artwork and summons are never part of the default installation.
+/release/cards/*
+!/release/cards/卡面替换说明.txt
+/release/materials/*
+!/release/materials/图标替换说明.txt
+/release/Servants/*
+!/release/Servants/把从者ZIP放这里.txt
+
+# Two large bundles are stored as ordinary Git files of at most 48 MiB.
+/release/resources/actions.pak
+/release/resources/music.pak

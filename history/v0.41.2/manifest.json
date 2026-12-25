@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "game": "Chaldea",
+  "platform": "Windows-x86_64",
+  "version": "0.41.2",
+  "files": {
+    "Chaldea.exe": {
+      "size": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    "Chaldea.pck": {
+      "size": 81757904,
+      "sha256": "b9b8b4948670f091715a59d8a096e7f181dd998bab0bc84cb4d57fc706729439"
+    },
+    "Servants/把从者ZIP放这里.txt": {
+      "size": 2855,
+      "sha256": "244e9f5b61ecbd58a17bf054ad48e7ea0dd8432a7e1c6473aaafaf4d4c46867f"
+    },
+    "cards/卡面替换说明.txt": {
+      "size": 4321,
+      "sha256": "8a42c9333a47403f937953c76c189b50b56dffcf9204a333c02720afbbd3ba8d"
+    },
+    "licenses/Audio-sources.txt": {
+      "size": 3127,
+      "sha256": "ef98b0148b6ca24e47712eb5379c028f35c746e808779f004db9c1ac90e7f333"
+    },
+    "licenses/Font-License.txt": {
+      "size": 4335,
+      "sha256": "871a129add759d3605780663b460670be1a555ad168158b7816aec4ba5f1fa56"
+    },
+    "licenses/Godot-Notices.txt": {
+      "size": 87779,
+      "sha256": "7a0a5eb0760e0a4ab946423fe8e3d6d08288cc788bc4477c536af9ede5ab3e8f"
+    },
+    "licenses/Kenney-Interface-CC0.txt": {
+      "size": 574,
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+    },
+    "licenses/Kenney-RPG-CC0.txt": {
+      "size": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "licenses/Workshop-SFX.txt": {
+      "size": 796,
+      "sha256": "e35ce226e540ca3a35cad31090072e0e2d81896e15231de5390442ba389370b1"
+    },
+    "licenses/Workshop-Voice.txt": {
+      "size": 1208,
+      "sha256": "36214e30b7b781c6e06e93d27790a84c2a9522555962b3ea17d65e68f4958f18"
+    },
+    "materials/图标替换说明.txt": {
+      "size": 1774,
+      "sha256": "97f2f303c31902c7ca00da1c55fe48130d04324cf5aa0bef68092bc641221b56"
+    },
+    "resources/actions.pak": {
+      "size": 103342495,
+      "sha256": "29082771373805497911b72ed07121a2c946efb52b5269cbe429753f548e000f"
+    },
+    "resources/actors.pak": {
+      "size": 6797670,
+      "sha256": "6195118b932eb185db51112cf04ecfc5bb0bec2fc9c6c3d18b400b321bcff03e"
+    },
+    "resources/art.pak": {
+      "size": 6174545,
+      "sha256": "35efba35759da5cc9d185f80c4930fb621e9e1723696c1a3b4d693aa406d7334"
+    },
+    "resources/essences.pak": {
+      "size": 31077016,
+      "sha256": "a3ea8e345122ea89f1169e9b2d4b1e327b367949540a3229c5d59ace5f6c7502"
+    },
+    "resources/fx.pak": {
+      "size": 348478,
+      "sha256": "e12e27b66311de9d7ad88c063358c6082e469949857db774b0315d718e661657"
+    },
+    "resources/maps.pak": {
+      "size": 29965645,
+      "sha256": "879b40930e646dfa99ba8db298211b8da01b03e4d6c148010311c45d39f07997"
+    },
+    "resources/music.pak": {
+      "size": 150488845,
+      "sha256": "78320a2d4a5349c9b8b1d736662c430e924eb9866d36bf8421a043c93f9e15b3"
+    },
+    "resources/part1.pak": {
+      "size": 630937,
+      "sha256": "0d27348ffd59b115a48948f59d50fefd37abe19b840f882db49251c935a76b01"
+    },
+    "先读我.txt": {
+      "size": 19673,
+      "sha256": "90252d2966e6388f6437551c90d92e86d4176b54af5ddfde08b54e6de6f4b328"
+    }
+  }
+}

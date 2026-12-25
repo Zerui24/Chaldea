@@ -1,0 +1,6661 @@
+{
+  "cards": [
+    {
+      "servant_id": 800100,
+      "collection_no": 1,
+      "name_zh": "玛修·基列莱特",
+      "class": "Shielder",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6791,
+        "hp": 10302
+      },
+      "back": "backs/Gold_Shielder.png",
+      "name_jp": "マシュ・キリエライト",
+      "name_en": "Mash Kyrielight"
+    },
+    {
+      "servant_id": 100100,
+      "collection_no": 2,
+      "name_zh": "阿尔托莉雅·潘德拉贡",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11221,
+        "hp": 15150
+      },
+      "name_jp": "アルトリア・ペンドラゴン",
+      "name_en": "Altria Pendragon"
+    },
+    {
+      "servant_id": 100200,
+      "collection_no": 3,
+      "name_zh": "阿尔托莉雅〔Alter〕",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10248,
+        "hp": 11589
+      },
+      "name_jp": "アルトリア・ペンドラゴン〔オルタ〕",
+      "name_en": "Altria Pendragon (Alter)"
+    },
+    {
+      "servant_id": 100300,
+      "collection_no": 4,
+      "name_zh": "阿尔托莉雅〔Lily〕",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 7726,
+        "hp": 10623
+      },
+      "name_jp": "アルトリア・ペンドラゴン〔リリィ〕",
+      "name_en": "Altria Pendragon (Lily)"
+    },
+    {
+      "servant_id": 100500,
+      "collection_no": 5,
+      "name_zh": "尼禄·克劳狄乌斯",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9449,
+        "hp": 11753
+      },
+      "name_jp": "ネロ・クラウディウス",
+      "name_en": "Nero Claudius"
+    },
+    {
+      "servant_id": 100800,
+      "collection_no": 6,
+      "name_zh": "齐格飞",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8181,
+        "hp": 14165
+      },
+      "name_jp": "ジークフリート",
+      "name_en": "Siegfried"
+    },
+    {
+      "servant_id": 101300,
+      "collection_no": 7,
+      "name_zh": "盖乌斯·尤利乌斯·恺撒",
+      "class": "Saber",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7497,
+        "hp": 9595
+      },
+      "name_jp": "ガイウス・ユリウス・カエサル",
+      "name_en": "Gaius Julius Caesar"
+    },
+    {
+      "servant_id": 101800,
+      "collection_no": 8,
+      "name_zh": "阿蒂拉",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12343,
+        "hp": 13907
+      },
+      "name_jp": "アルテラ",
+      "name_en": "Altera"
+    },
+    {
+      "servant_id": 102200,
+      "collection_no": 9,
+      "name_zh": "吉尔·德·雷",
+      "class": "Saber",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6615,
+        "hp": 10498
+      },
+      "name_jp": "ジル・ド・レェ",
+      "name_en": "Gilles de Rais"
+    },
+    {
+      "servant_id": 102600,
+      "collection_no": 10,
+      "name_zh": "骑士迪昂",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8765,
+        "hp": 13256
+      },
+      "name_jp": "シュヴァリエ・デオン",
+      "name_en": "Chevalier d'Eon"
+    },
+    {
+      "servant_id": 200100,
+      "collection_no": 11,
+      "name_zh": "卫宫",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9398,
+        "hp": 11521
+      },
+      "name_jp": "エミヤ",
+      "name_en": "Emiya"
+    },
+    {
+      "servant_id": 200200,
+      "collection_no": 12,
+      "name_zh": "吉尔伽美什",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12280,
+        "hp": 13097
+      },
+      "name_jp": "ギルガメッシュ",
+      "name_en": "Gilgamesh"
+    },
+    {
+      "servant_id": 200300,
+      "collection_no": 13,
+      "name_zh": "罗宾汉",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6715,
+        "hp": 10187
+      },
+      "name_jp": "ロビンフッド",
+      "name_en": "Robin Hood"
+    },
+    {
+      "servant_id": 200500,
+      "collection_no": 14,
+      "name_zh": "阿塔兰忒",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8633,
+        "hp": 12476
+      },
+      "name_jp": "アタランテ",
+      "name_en": "Atalante"
+    },
+    {
+      "servant_id": 201200,
+      "collection_no": 15,
+      "name_zh": "尤瑞艾莉",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7032,
+        "hp": 9506
+      },
+      "name_jp": "エウリュアレ",
+      "name_en": "Euryale"
+    },
+    {
+      "servant_id": 201300,
+      "collection_no": 16,
+      "name_zh": "阿拉什",
+      "class": "Archer",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5816,
+        "hp": 7122
+      },
+      "name_jp": "アーラシュ",
+      "name_en": "Arash"
+    },
+    {
+      "servant_id": 300100,
+      "collection_no": 17,
+      "name_zh": "库·丘林",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7239,
+        "hp": 9593
+      },
+      "name_jp": "クー・フーリン",
+      "name_en": "Cú Chulainn"
+    },
+    {
+      "servant_id": 300500,
+      "collection_no": 18,
+      "name_zh": "伊丽莎白·巴托里",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9122,
+        "hp": 11870
+      },
+      "name_jp": "エリザベート・バートリー",
+      "name_en": "Elisabeth Báthory"
+    },
+    {
+      "servant_id": 300600,
+      "collection_no": 19,
+      "name_zh": "武藏坊弁庆",
+      "class": "Lancer",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5801,
+        "hp": 9149
+      },
+      "name_jp": "武蔵坊弁慶",
+      "name_en": "Musashibou Benkei"
+    },
+    {
+      "servant_id": 300700,
+      "collection_no": 20,
+      "name_zh": "库·丘林〔Prototype〕",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7082,
+        "hp": 10098
+      },
+      "name_jp": "クー・フーリン〔プロトタイプ〕",
+      "name_en": "Cú Chulainn (Prototype)"
+    },
+    {
+      "servant_id": 300900,
+      "collection_no": 21,
+      "name_zh": "列奥尼达一世",
+      "class": "Lancer",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6583,
+        "hp": 7959
+      },
+      "name_jp": "レオニダス一世",
+      "name_en": "Leonidas I"
+    },
+    {
+      "servant_id": 301000,
+      "collection_no": 22,
+      "name_zh": "罗穆路斯",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7239,
+        "hp": 9883
+      },
+      "name_jp": "ロムルス",
+      "name_en": "Romulus"
+    },
+    {
+      "servant_id": 400100,
+      "collection_no": 23,
+      "name_zh": "歌果",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7200,
+        "hp": 8937
+      },
+      "name_jp": "メドゥーサ",
+      "name_en": "Medusa"
+    },
+    {
+      "servant_id": 400600,
+      "collection_no": 24,
+      "name_zh": "乔尔乔斯",
+      "class": "Rider",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5236,
+        "hp": 9200
+      },
+      "name_jp": "ゲオルギウス",
+      "name_en": "Georgios"
+    },
+    {
+      "servant_id": 400800,
+      "collection_no": 25,
+      "name_zh": "爱迪·萨奇",
+      "class": "Rider",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6188,
+        "hp": 7907
+      },
+      "name_jp": "エドワード・ティーチ",
+      "name_en": "Edward Teach"
+    },
+    {
+      "servant_id": 401100,
+      "collection_no": 26,
+      "name_zh": "布狄卡",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6289,
+        "hp": 10130
+      },
+      "name_jp": "ブーディカ",
+      "name_en": "Boudica"
+    },
+    {
+      "servant_id": 401400,
+      "collection_no": 27,
+      "name_zh": "牛若丸",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7076,
+        "hp": 9028
+      },
+      "name_jp": "牛若丸",
+      "name_en": "Ushiwakamaru"
+    },
+    {
+      "servant_id": 401500,
+      "collection_no": 28,
+      "name_zh": "亚历山大",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7356,
+        "hp": 8640
+      },
+      "name_jp": "アレキサンダー",
+      "name_en": "Alexander"
+    },
+    {
+      "servant_id": 401700,
+      "collection_no": 29,
+      "name_zh": "玛丽·安托瓦内特",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8293,
+        "hp": 12348
+      },
+      "name_jp": "マリー・アントワネット",
+      "name_en": "Marie Antoinette"
+    },
+    {
+      "servant_id": 401900,
+      "collection_no": 30,
+      "name_zh": "玛尔达",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8014,
+        "hp": 13068
+      },
+      "name_jp": "マルタ",
+      "name_en": "Martha"
+    },
+    {
+      "servant_id": 500100,
+      "collection_no": 31,
+      "name_zh": "美狄亚",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7418,
+        "hp": 8643
+      },
+      "name_jp": "メディア",
+      "name_en": "Medea"
+    },
+    {
+      "servant_id": 500200,
+      "collection_no": 32,
+      "name_zh": "吉尔·德·雷",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6514,
+        "hp": 9506
+      },
+      "name_jp": "ジル・ド・レェ",
+      "name_en": "Gilles de Rais"
+    },
+    {
+      "servant_id": 500500,
+      "collection_no": 33,
+      "name_zh": "汉斯·克里斯蒂安·安徒生",
+      "class": "Caster",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5758,
+        "hp": 8484
+      },
+      "name_jp": "ハンス・クリスチャン・アンデルセン",
+      "name_en": "Hans Christian Andersen"
+    },
+    {
+      "servant_id": 500700,
+      "collection_no": 34,
+      "name_zh": "威廉·莎士比亚",
+      "class": "Caster",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5798,
+        "hp": 8080
+      },
+      "name_jp": "ウィリアム・シェイクスピア",
+      "name_en": "William Shakespeare"
+    },
+    {
+      "servant_id": 501400,
+      "collection_no": 35,
+      "name_zh": "梅菲斯托费勒斯",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6839,
+        "hp": 9216
+      },
+      "name_jp": "メフィストフェレス",
+      "name_en": "Mephistopheles"
+    },
+    {
+      "servant_id": 501500,
+      "collection_no": 36,
+      "name_zh": "沃尔夫冈·阿马德乌斯·莫扎特",
+      "class": "Caster",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5195,
+        "hp": 7129
+      },
+      "name_jp": "ヴォルフガング・アマデウス・モーツァルト",
+      "name_en": "Wolfgang Amadeus Mozart"
+    },
+    {
+      "servant_id": 501900,
+      "collection_no": 37,
+      "name_zh": "诸葛孔明〔埃尔梅罗Ⅱ世〕",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10598,
+        "hp": 14259
+      },
+      "name_jp": "諸葛孔明〔エルメロイⅡ世〕",
+      "name_en": "Zhuge Liang (Lord El-Melloi II)"
+    },
+    {
+      "servant_id": 502100,
+      "collection_no": 38,
+      "name_zh": "库·丘林",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6580,
+        "hp": 9604
+      },
+      "name_jp": "クー・フーリン",
+      "name_en": "Cú Chulainn"
+    },
+    {
+      "servant_id": 600100,
+      "collection_no": 39,
+      "name_zh": "佐佐木小次郎",
+      "class": "Assassin",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5735,
+        "hp": 6220
+      },
+      "name_jp": "佐々木小次郎",
+      "name_en": "Sasaki Kojirou"
+    },
+    {
+      "servant_id": 600200,
+      "collection_no": 40,
+      "name_zh": "咒腕哈桑",
+      "class": "Assassin",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6280,
+        "hp": 7594
+      },
+      "name_jp": "呪腕のハサン",
+      "name_en": "Hassan of the Cursed Arm"
+    },
+    {
+      "servant_id": 601000,
+      "collection_no": 41,
+      "name_zh": "斯忒诺",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8985,
+        "hp": 11518
+      },
+      "name_jp": "ステンノ",
+      "name_en": "Stheno"
+    },
+    {
+      "servant_id": 601100,
+      "collection_no": 42,
+      "name_zh": "匕见",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7207,
+        "hp": 8293
+      },
+      "name_jp": "荊軻",
+      "name_en": "Jing Ke"
+    },
+    {
+      "servant_id": 601200,
+      "collection_no": 43,
+      "name_zh": "夏尔·亨利·桑松",
+      "class": "Assassin",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5456,
+        "hp": 8309
+      },
+      "name_jp": "シャルル＝アンリ・サンソン",
+      "name_en": "Charles-Henri Sanson"
+    },
+    {
+      "servant_id": 601300,
+      "collection_no": 44,
+      "name_zh": "剧院魅影",
+      "class": "Assassin",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5654,
+        "hp": 8393
+      },
+      "name_jp": "ファントム・オブ・ジ・オペラ",
+      "name_en": "Phantom of the Opera"
+    },
+    {
+      "servant_id": 601400,
+      "collection_no": 45,
+      "name_zh": "玛塔·哈丽",
+      "class": "Assassin",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5377,
+        "hp": 6565
+      },
+      "name_jp": "マタ・ハリ",
+      "name_en": "Mata Hari"
+    },
+    {
+      "servant_id": 601700,
+      "collection_no": 46,
+      "name_zh": "卡米拉",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9408,
+        "hp": 10473
+      },
+      "name_jp": "カーミラ",
+      "name_en": "Carmilla"
+    },
+    {
+      "servant_id": 700100,
+      "collection_no": 47,
+      "name_zh": "赫拉克勒斯",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10655,
+        "hp": 10327
+      },
+      "name_jp": "ヘラクレス",
+      "name_en": "Heracles"
+    },
+    {
+      "servant_id": 700200,
+      "collection_no": 48,
+      "name_zh": "兰斯洛特",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10477,
+        "hp": 10327
+      },
+      "name_jp": "ランスロット",
+      "name_en": "Lancelot"
+    },
+    {
+      "servant_id": 700300,
+      "collection_no": 49,
+      "name_zh": "虎狼",
+      "class": "Berserker",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 8119,
+        "hp": 8302
+      },
+      "name_jp": "呂布奉先",
+      "name_en": "Lu Bu Fengxian"
+    },
+    {
+      "servant_id": 700500,
+      "collection_no": 50,
+      "name_zh": "斯巴达克斯",
+      "class": "Berserker",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5073,
+        "hp": 7722
+      },
+      "name_jp": "スパルタクス",
+      "name_en": "Spartacus"
+    },
+    {
+      "servant_id": 700600,
+      "collection_no": 51,
+      "name_zh": "坂田金时",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12712,
+        "hp": 12150
+      },
+      "name_jp": "坂田金時",
+      "name_en": "Sakata Kintoki"
+    },
+    {
+      "servant_id": 700700,
+      "collection_no": 52,
+      "name_zh": "弗拉德三世",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11499,
+        "hp": 13770
+      },
+      "name_jp": "ヴラド三世",
+      "name_en": "Vlad III"
+    },
+    {
+      "servant_id": 700900,
+      "collection_no": 53,
+      "name_zh": "阿斯忒里俄斯",
+      "class": "Berserker",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 6037,
+        "hp": 6604
+      },
+      "name_jp": "アステリオス",
+      "name_en": "Asterios"
+    },
+    {
+      "servant_id": 701000,
+      "collection_no": 54,
+      "name_zh": "卡利古拉",
+      "class": "Berserker",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6831,
+        "hp": 7303
+      },
+      "name_jp": "カリギュラ",
+      "name_en": "Caligula"
+    },
+    {
+      "servant_id": 701100,
+      "collection_no": 55,
+      "name_zh": "大流士三世",
+      "class": "Berserker",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7608,
+        "hp": 8763
+      },
+      "name_jp": "ダレイオス三世",
+      "name_en": "Darius III"
+    },
+    {
+      "servant_id": 701300,
+      "collection_no": 56,
+      "name_zh": "清姬",
+      "class": "Berserker",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6644,
+        "hp": 9166
+      },
+      "name_jp": "清姫",
+      "name_en": "Kiyohime"
+    },
+    {
+      "servant_id": 701500,
+      "collection_no": 57,
+      "name_zh": "血斧埃里克",
+      "class": "Berserker",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6290,
+        "hp": 7688
+      },
+      "name_jp": "エイリーク・ブラッドアクス",
+      "name_en": "Eric Bloodaxe"
+    },
+    {
+      "servant_id": 701600,
+      "collection_no": 58,
+      "name_zh": "玉藻猫",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9026,
+        "hp": 11458
+      },
+      "name_jp": "タマモキャット",
+      "name_en": "Tamamo Cat"
+    },
+    {
+      "servant_id": 900100,
+      "collection_no": 59,
+      "name_zh": "贞德",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9593,
+        "hp": 16500
+      },
+      "name_jp": "ジャンヌ・ダルク",
+      "name_en": "Jeanne d'Arc"
+    },
+    {
+      "servant_id": 200900,
+      "collection_no": 60,
+      "name_zh": "俄里翁",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11107,
+        "hp": 14553
+      },
+      "name_jp": "オリオン",
+      "name_en": "Orion"
+    },
+    {
+      "servant_id": 502600,
+      "collection_no": 61,
+      "name_zh": "伊丽莎白·巴托里〔万圣节〕",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8616,
+        "hp": 11404
+      },
+      "name_jp": "エリザベート・バートリー〔ハロウィン〕",
+      "name_en": "Elisabeth Báthory (Halloween)"
+    },
+    {
+      "servant_id": 500300,
+      "collection_no": 62,
+      "name_zh": "玉藻前",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10546,
+        "hp": 14259
+      },
+      "name_jp": "玉藻の前",
+      "name_en": "Tamamo-no-Mae"
+    },
+    {
+      "servant_id": 200600,
+      "collection_no": 63,
+      "name_zh": "大卫",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7736,
+        "hp": 8643
+      },
+      "name_jp": "ダビデ",
+      "name_en": "David"
+    },
+    {
+      "servant_id": 301600,
+      "collection_no": 64,
+      "name_zh": "赫克托耳",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6928,
+        "hp": 10200
+      },
+      "name_jp": "ヘクトール",
+      "name_en": "Hektor"
+    },
+    {
+      "servant_id": 400300,
+      "collection_no": 65,
+      "name_zh": "弗朗西斯·德雷克",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11326,
+        "hp": 12830
+      },
+      "name_jp": "フランシス・ドレイク",
+      "name_en": "Francis Drake"
+    },
+    {
+      "servant_id": 400900,
+      "collection_no": 66,
+      "name_zh": "安妮·伯妮＆玛莉·瑞德",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9029,
+        "hp": 11286
+      },
+      "name_jp": "アン・ボニー＆メアリー・リード",
+      "name_en": "Anne Bonny & Mary Read"
+    },
+    {
+      "servant_id": 501700,
+      "collection_no": 67,
+      "name_zh": "美狄亚〔Lily〕",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 7766,
+        "hp": 13070
+      },
+      "name_jp": "メディア〔リリィ〕",
+      "name_en": "Medea (Lily)"
+    },
+    {
+      "servant_id": 102700,
+      "collection_no": 68,
+      "name_zh": "冲田总司",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12068,
+        "hp": 13225
+      },
+      "name_jp": "沖田総司",
+      "name_en": "Okita Souji"
+    },
+    {
+      "servant_id": 202400,
+      "collection_no": 69,
+      "name_zh": "织田信长",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9494,
+        "hp": 11637
+      },
+      "name_jp": "織田信長",
+      "name_en": "Oda Nobunaga"
+    },
+    {
+      "servant_id": 301300,
+      "collection_no": 70,
+      "name_zh": "斯卡哈",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11375,
+        "hp": 14825
+      },
+      "name_jp": "スカサハ",
+      "name_en": "Scáthach"
+    },
+    {
+      "servant_id": 300200,
+      "collection_no": 71,
+      "name_zh": "迪尔姆德·奥迪那",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6877,
+        "hp": 10098
+      },
+      "name_jp": "ディルムッド・オディナ",
+      "name_en": "Diarmuid Ua Duibhne"
+    },
+    {
+      "servant_id": 101400,
+      "collection_no": 72,
+      "name_zh": "弗格斯·马克·罗伊",
+      "class": "Saber",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7460,
+        "hp": 9786
+      },
+      "name_jp": "フェルグス・マック・ロイ",
+      "name_en": "Fergus mac Róich"
+    },
+    {
+      "servant_id": 402200,
+      "collection_no": 73,
+      "name_zh": "阿尔托莉雅·潘德拉贡〔圣诞Alter〕",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9258,
+        "hp": 11286
+      },
+      "name_jp": "アルトリア・ペンドラゴン〔サンタオルタ〕",
+      "name_en": "Altria Pendragon (Santa Alter)"
+    },
+    {
+      "servant_id": 500400,
+      "collection_no": 74,
+      "name_zh": "童谣",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8629,
+        "hp": 11882
+      },
+      "name_jp": "ナーサリー・ライム",
+      "name_en": "Nursery Rhyme"
+    },
+    {
+      "servant_id": 600500,
+      "collection_no": 75,
+      "name_zh": "雾都弃子",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11557,
+        "hp": 12696
+      },
+      "name_jp": "ジャック・ザ・リッパー",
+      "name_en": "Jack the Ripper"
+    },
+    {
+      "servant_id": 100900,
+      "collection_no": 76,
+      "name_zh": "莫德雷德",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11723,
+        "hp": 14680
+      },
+      "name_jp": "モードレッド",
+      "name_en": "Mordred"
+    },
+    {
+      "servant_id": 201100,
+      "collection_no": 77,
+      "name_zh": "尼古拉·特斯拉",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11781,
+        "hp": 13825
+      },
+      "name_jp": "ニコラ・テスラ",
+      "name_en": "Nikola Tesla"
+    },
+    {
+      "servant_id": 301900,
+      "collection_no": 78,
+      "name_zh": "阿尔托莉雅·潘德拉贡〔Alter〕",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9968,
+        "hp": 11761
+      },
+      "name_jp": "アルトリア・ペンドラゴン〔オルタ〕",
+      "name_en": "Altria Pendragon (Alter)"
+    },
+    {
+      "servant_id": 501000,
+      "collection_no": 79,
+      "name_zh": "冯·霍恩海姆·帕拉塞尔苏斯",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6711,
+        "hp": 9506
+      },
+      "name_jp": "ヴァン・ホーエンハイム・パラケルスス",
+      "name_en": "Paracelsus von Hohenheim"
+    },
+    {
+      "servant_id": 501100,
+      "collection_no": 80,
+      "name_zh": "查尔斯·巴贝奇",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 5996,
+        "hp": 10887
+      },
+      "name_jp": "チャールズ・バベッジ",
+      "name_en": "Charles Babbage"
+    },
+    {
+      "servant_id": 600700,
+      "collection_no": 81,
+      "name_zh": "亨利·杰基尔＆海德",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6320,
+        "hp": 9675
+      },
+      "name_jp": "ヘンリー・ジキル＆ハイド",
+      "name_en": "Henry Jekyll & Hyde"
+    },
+    {
+      "servant_id": 700400,
+      "collection_no": 82,
+      "name_zh": "弗兰肯斯坦",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9441,
+        "hp": 10687
+      },
+      "name_jp": "フランケンシュタイン",
+      "name_en": "Frankenstein"
+    },
+    {
+      "servant_id": 201500,
+      "collection_no": 84,
+      "name_zh": "阿周那",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12342,
+        "hp": 13230
+      },
+      "name_jp": "アルジュナ",
+      "name_en": "Arjuna"
+    },
+    {
+      "servant_id": 300400,
+      "collection_no": 85,
+      "name_zh": "迦尔纳",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11976,
+        "hp": 13632
+      },
+      "name_jp": "カルナ",
+      "name_en": "Karna"
+    },
+    {
+      "servant_id": 601800,
+      "collection_no": 86,
+      "name_zh": "谜之女主角X",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11761,
+        "hp": 12696
+      },
+      "name_jp": "謎のヒロインX",
+      "name_en": "Mysterious Heroine X"
+    },
+    {
+      "servant_id": 301100,
+      "collection_no": 87,
+      "name_zh": "芬恩·麦克库尔",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8930,
+        "hp": 12750
+      },
+      "name_jp": "フィン・マックール",
+      "name_en": "Fionn mac Cumhaill"
+    },
+    {
+      "servant_id": 301200,
+      "collection_no": 88,
+      "name_zh": "布伦希尔德",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11432,
+        "hp": 14825
+      },
+      "name_jp": "ブリュンヒルデ",
+      "name_en": "Brynhild"
+    },
+    {
+      "servant_id": 700800,
+      "collection_no": 89,
+      "name_zh": "贝奥武夫",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10247,
+        "hp": 10327
+      },
+      "name_jp": "ベオウルフ",
+      "name_en": "Beowulf"
+    },
+    {
+      "servant_id": 100600,
+      "collection_no": 90,
+      "name_zh": "尼禄·克劳狄乌斯〔新娘〕",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11607,
+        "hp": 14248
+      },
+      "name_jp": "ネロ・クラウディウス〔ブライド〕",
+      "name_en": "Nero Claudius (Bride)"
+    },
+    {
+      "servant_id": 102800,
+      "collection_no": 91,
+      "name_zh": "两仪式",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10721,
+        "hp": 15453
+      },
+      "name_jp": "両儀式",
+      "name_en": "Ryougi Shiki (Saber)"
+    },
+    {
+      "servant_id": 602300,
+      "collection_no": 92,
+      "name_zh": "两仪式",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8867,
+        "hp": 11055
+      },
+      "name_jp": "両儀式",
+      "name_en": "Ryougi Shiki (Assassin)"
+    },
+    {
+      "servant_id": 900200,
+      "collection_no": 93,
+      "name_zh": "天草四郎",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10972,
+        "hp": 14107
+      },
+      "name_jp": "天草四郎",
+      "name_en": "Amakusa Shirou"
+    },
+    {
+      "servant_id": 400400,
+      "collection_no": 94,
+      "name_zh": "阿斯托尔福",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8937,
+        "hp": 11172
+      },
+      "name_jp": "アストルフォ",
+      "name_en": "Astolfo"
+    },
+    {
+      "servant_id": 201800,
+      "collection_no": 95,
+      "name_zh": "幼吉尔",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7696,
+        "hp": 8731
+      },
+      "name_jp": "子ギル",
+      "name_en": "Gilgamesh (Child)"
+    },
+    {
+      "servant_id": 1100200,
+      "collection_no": 96,
+      "name_zh": "岩窟王",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12641,
+        "hp": 12177
+      },
+      "name_jp": "巌窟王",
+      "name_en": "Edmond Dantès"
+    },
+    {
+      "servant_id": 701400,
+      "collection_no": 97,
+      "name_zh": "南丁格尔",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10184,
+        "hp": 15221
+      },
+      "name_jp": "ナイチンゲール",
+      "name_en": "Florence Nightingale"
+    },
+    {
+      "servant_id": 702000,
+      "collection_no": 98,
+      "name_zh": "库·丘林〔Alter〕",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12805,
+        "hp": 12210
+      },
+      "name_jp": "クー・フーリン〔オルタ〕",
+      "name_en": "Cú Chulainn (Alter)"
+    },
+    {
+      "servant_id": 401300,
+      "collection_no": 99,
+      "name_zh": "女王梅芙",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10296,
+        "hp": 13968
+      },
+      "name_jp": "女王メイヴ",
+      "name_en": "Queen Medb"
+    },
+    {
+      "servant_id": 502300,
+      "collection_no": 100,
+      "name_zh": "海伦娜·布拉瓦茨基",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8629,
+        "hp": 11882
+      },
+      "name_jp": "エレナ・ブラヴァツキー",
+      "name_en": "Helena Blavatsky"
+    },
+    {
+      "servant_id": 101900,
+      "collection_no": 101,
+      "name_zh": "罗摩",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9854,
+        "hp": 11993
+      },
+      "name_jp": "ラーマ",
+      "name_en": "Rama"
+    },
+    {
+      "servant_id": 301700,
+      "collection_no": 102,
+      "name_zh": "李书文",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9653,
+        "hp": 11360
+      },
+      "name_jp": "李書文",
+      "name_en": "Li Shuwen"
+    },
+    {
+      "servant_id": 502500,
+      "collection_no": 103,
+      "name_zh": "托马斯·爱迪生",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 7952,
+        "hp": 11882
+      },
+      "name_jp": "トーマス・エジソン",
+      "name_en": "Thomas Edison"
+    },
+    {
+      "servant_id": 501600,
+      "collection_no": 104,
+      "name_zh": "杰罗尼莫",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6857,
+        "hp": 9123
+      },
+      "name_jp": "ジェロニモ",
+      "name_en": "Geronimo"
+    },
+    {
+      "servant_id": 201000,
+      "collection_no": 105,
+      "name_zh": "比利小子",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6890,
+        "hp": 9506
+      },
+      "name_jp": "ビリー・ザ・キッド",
+      "name_en": "Billy the Kid"
+    },
+    {
+      "servant_id": 1100300,
+      "collection_no": 106,
+      "name_zh": "贞德〔Alter〕",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 13244,
+        "hp": 11761
+      },
+      "name_jp": "ジャンヌ・ダルク〔オルタ〕",
+      "name_en": "Jeanne d'Arc (Alter)"
+    },
+    {
+      "servant_id": 1100100,
+      "collection_no": 107,
+      "name_zh": "安哥拉曼纽",
+      "class": "Avenger",
+      "rarity": 0,
+      "base_stats": {
+        "level": 65,
+        "atk": 5683,
+        "hp": 7981
+      },
+      "back": "backs/安哥拉曼纽.png",
+      "name_jp": "アンリマユ",
+      "name_en": "Aŋra Mainiiu"
+    },
+    {
+      "servant_id": 400200,
+      "collection_no": 108,
+      "name_zh": "伊斯坎达尔",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11560,
+        "hp": 13219
+      },
+      "name_jp": "イスカンダル",
+      "name_en": "Iskandar"
+    },
+    {
+      "servant_id": 601500,
+      "collection_no": 109,
+      "name_zh": "卫宫〔Assassin〕",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8958,
+        "hp": 11168
+      },
+      "name_jp": "エミヤ〔アサシン〕",
+      "name_en": "Emiya (Assassin)"
+    },
+    {
+      "servant_id": 600300,
+      "collection_no": 110,
+      "name_zh": "百貌哈桑",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6686,
+        "hp": 9310
+      },
+      "name_jp": "百貌のハサン",
+      "name_en": "Hassan of the Hundred Personas"
+    },
+    {
+      "servant_id": 502000,
+      "collection_no": 111,
+      "name_zh": "爱丽丝菲尔〔天之衣〕",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8237,
+        "hp": 12476
+      },
+      "name_jp": "アイリスフィール〔天の衣〕",
+      "name_en": "Irisviel (Holy Grail)"
+    },
+    {
+      "servant_id": 602100,
+      "collection_no": 112,
+      "name_zh": "酒吞童子",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11993,
+        "hp": 12825
+      },
+      "name_jp": "酒呑童子",
+      "name_en": "Shuten-Douji"
+    },
+    {
+      "servant_id": 502200,
+      "collection_no": 113,
+      "name_zh": "西行者",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11658,
+        "hp": 12965
+      },
+      "name_jp": "玄奘三蔵",
+      "name_en": "Xuanzang Sanzang"
+    },
+    {
+      "servant_id": 702300,
+      "collection_no": 114,
+      "name_zh": "源赖光",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11556,
+        "hp": 13500
+      },
+      "name_jp": "源頼光",
+      "name_en": "Minamoto-no-Raikou"
+    },
+    {
+      "servant_id": 402300,
+      "collection_no": 115,
+      "name_zh": "坂田金时",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9819,
+        "hp": 10800
+      },
+      "name_jp": "坂田金時",
+      "name_en": "Sakata Kintoki (Rider)"
+    },
+    {
+      "servant_id": 702200,
+      "collection_no": 116,
+      "name_zh": "茨木童子",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9636,
+        "hp": 10954
+      },
+      "name_jp": "茨木童子",
+      "name_en": "Ibaraki-Douji"
+    },
+    {
+      "servant_id": 601900,
+      "collection_no": 117,
+      "name_zh": "风魔小太郎",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7091,
+        "hp": 8844
+      },
+      "name_jp": "風魔小太郎",
+      "name_en": "Fuuma \"Evil-wind\" Kotarou"
+    },
+    {
+      "servant_id": 401200,
+      "collection_no": 118,
+      "name_zh": "奥斯曼狄斯",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11971,
+        "hp": 12830
+      },
+      "name_jp": "オジマンディアス",
+      "name_en": "Ozymandias"
+    },
+    {
+      "servant_id": 302000,
+      "collection_no": 119,
+      "name_zh": "阿尔托莉雅·潘德拉贡",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10995,
+        "hp": 15606
+      },
+      "name_jp": "アルトリア・ペンドラゴン",
+      "name_en": "Altria Pendragon (Lancer)"
+    },
+    {
+      "servant_id": 501200,
+      "collection_no": 120,
+      "name_zh": "尼托克丽丝",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9060,
+        "hp": 11288
+      },
+      "name_jp": "ニトクリス",
+      "name_en": "Nitocris"
+    },
+    {
+      "servant_id": 102000,
+      "collection_no": 121,
+      "name_zh": "兰斯洛特",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9949,
+        "hp": 11589
+      },
+      "name_jp": "ランスロット",
+      "name_en": "Lancelot"
+    },
+    {
+      "servant_id": 200800,
+      "collection_no": 122,
+      "name_zh": "崔斯坦",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9735,
+        "hp": 11637
+      },
+      "name_jp": "トリスタン",
+      "name_en": "Tristan"
+    },
+    {
+      "servant_id": 100700,
+      "collection_no": 123,
+      "name_zh": "高文",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10173,
+        "hp": 11419
+      },
+      "name_jp": "ガウェイン",
+      "name_en": "Gawain"
+    },
+    {
+      "servant_id": 600900,
+      "collection_no": 124,
+      "name_zh": "静谧哈桑",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6636,
+        "hp": 9310
+      },
+      "name_jp": "静謐のハサン",
+      "name_en": "Hassan of the Serenity"
+    },
+    {
+      "servant_id": 201400,
+      "collection_no": 125,
+      "name_zh": "俵藤太",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7032,
+        "hp": 9800
+      },
+      "name_jp": "俵藤太",
+      "name_en": "Tawara Touta"
+    },
+    {
+      "servant_id": 101200,
+      "collection_no": 126,
+      "name_zh": "贝德维尔",
+      "class": "Saber",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7627,
+        "hp": 9595
+      },
+      "name_jp": "ベディヴィエール",
+      "name_en": "Bedivere"
+    },
+    {
+      "servant_id": 500900,
+      "collection_no": 127,
+      "name_zh": "莱昂纳多·达·芬奇",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10598,
+        "hp": 14259
+      },
+      "name_jp": "レオナルド・ダ・ヴィンチ",
+      "name_en": "Leonardo da Vinci"
+    },
+    {
+      "servant_id": 302400,
+      "collection_no": 128,
+      "name_zh": "玉藻前",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10726,
+        "hp": 15147
+      },
+      "name_jp": "玉藻の前",
+      "name_en": "Tamamo-no-Mae (Lancer)"
+    },
+    {
+      "servant_id": 202600,
+      "collection_no": 129,
+      "name_zh": "阿尔托莉雅·潘德拉贡",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11276,
+        "hp": 14553
+      },
+      "name_jp": "アルトリア・ペンドラゴン",
+      "name_en": "Altria Pendragon (Archer)"
+    },
+    {
+      "servant_id": 502700,
+      "collection_no": 130,
+      "name_zh": "玛丽·安托瓦内特",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9060,
+        "hp": 11404
+      },
+      "name_jp": "マリー・アントワネット",
+      "name_en": "Marie Antoinette (Caster)"
+    },
+    {
+      "servant_id": 202500,
+      "collection_no": 131,
+      "name_zh": "安妮·伯妮＆玛莉·瑞德",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9446,
+        "hp": 11521
+      },
+      "name_jp": "アン・ボニー＆メアリー・リード",
+      "name_en": "Anne Bonny & Mary Read (Archer)"
+    },
+    {
+      "servant_id": 402400,
+      "collection_no": 132,
+      "name_zh": "莫德雷德",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9212,
+        "hp": 11400
+      },
+      "name_jp": "モードレッド",
+      "name_en": "Mordred (Rider)"
+    },
+    {
+      "servant_id": 602400,
+      "collection_no": 133,
+      "name_zh": "斯卡哈",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9049,
+        "hp": 11168
+      },
+      "name_jp": "スカサハ",
+      "name_en": "Scáthach (Assassin)"
+    },
+    {
+      "servant_id": 302500,
+      "collection_no": 134,
+      "name_zh": "清姬",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8936,
+        "hp": 11870
+      },
+      "name_jp": "清姫",
+      "name_en": "Kiyohime (Lancer)"
+    },
+    {
+      "servant_id": 900400,
+      "collection_no": 135,
+      "name_zh": "玛尔达",
+      "class": "Ruler",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9546,
+        "hp": 11250
+      },
+      "name_jp": "マルタ",
+      "name_en": "Martha (Ruler)"
+    },
+    {
+      "servant_id": 502800,
+      "collection_no": 136,
+      "name_zh": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10857,
+        "hp": 13825
+      },
+      "name_jp": "イリヤスフィール・フォン・アインツベルン",
+      "name_en": "Illyasviel von Einzbern"
+    },
+    {
+      "servant_id": 202700,
+      "collection_no": 137,
+      "name_zh": "克洛伊·冯·爱因兹贝伦",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9845,
+        "hp": 10914
+      },
+      "name_jp": "クロエ・フォン・アインツベルン",
+      "name_en": "Chloe von Einzbern"
+    },
+    {
+      "servant_id": 101000,
+      "collection_no": 138,
+      "name_zh": "伊丽莎白·巴托里〔勇者〕",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9899,
+        "hp": 11248
+      },
+      "name_jp": "エリザベート・バートリー〔ブレイブ〕",
+      "name_en": "Elisabeth Báthory (Brave)"
+    },
+    {
+      "servant_id": 600800,
+      "collection_no": 139,
+      "name_zh": "克娄巴特拉",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11088,
+        "hp": 13402
+      },
+      "name_jp": "クレオパトラ",
+      "name_en": "Cleopatra"
+    },
+    {
+      "servant_id": 300300,
+      "collection_no": 140,
+      "name_zh": "弗拉德三世〔EXTRA〕",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8775,
+        "hp": 13005
+      },
+      "name_jp": "ヴラド三世〔EXTRA〕",
+      "name_en": "Vlad III (EXTRA)"
+    },
+    {
+      "servant_id": 302600,
+      "collection_no": 141,
+      "name_zh": "贞德·Alter·Santa·Lily",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9261,
+        "hp": 11870
+      },
+      "name_jp": "ジャンヌ・ダルク・オルタ・サンタ・リリィ",
+      "name_en": "Jeanne d'Arc Alter Santa Lily"
+    },
+    {
+      "servant_id": 202000,
+      "collection_no": 142,
+      "name_zh": "伊什塔尔",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12252,
+        "hp": 13965
+      },
+      "name_jp": "イシュタル",
+      "name_en": "Ishtar"
+    },
+    {
+      "servant_id": 300800,
+      "collection_no": 143,
+      "name_zh": "恩奇都",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10780,
+        "hp": 15300
+      },
+      "name_jp": "エルキドゥ",
+      "name_en": "Enkidu"
+    },
+    {
+      "servant_id": 401800,
+      "collection_no": 144,
+      "name_zh": "魁札尔·科亚特尔",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12001,
+        "hp": 12960
+      },
+      "name_jp": "ケツァル・コアトル",
+      "name_en": "Quetzalcoatl"
+    },
+    {
+      "servant_id": 501800,
+      "collection_no": 145,
+      "name_zh": "吉尔伽美什",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8460,
+        "hp": 12005
+      },
+      "name_jp": "ギルガメッシュ",
+      "name_en": "Gilgamesh"
+    },
+    {
+      "servant_id": 302700,
+      "collection_no": 146,
+      "name_zh": "美杜莎",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8253,
+        "hp": 13119
+      },
+      "name_jp": "メドゥーサ",
+      "name_en": "Medusa"
+    },
+    {
+      "servant_id": 1100400,
+      "collection_no": 147,
+      "name_zh": "戈耳工",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10706,
+        "hp": 10197
+      },
+      "name_jp": "ゴルゴーン",
+      "name_en": "Gorgon"
+    },
+    {
+      "servant_id": 302800,
+      "collection_no": 148,
+      "name_zh": "豹人",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7022,
+        "hp": 9593
+      },
+      "name_jp": "ジャガーマン",
+      "name_en": "Jaguar Warrior"
+    },
+    {
+      "servant_id": 500800,
+      "collection_no": 150,
+      "name_zh": "梅林",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10546,
+        "hp": 14259
+      },
+      "name_jp": "マーリン",
+      "name_en": "Merlin"
+    },
+    {
+      "servant_id": 101700,
+      "collection_no": 153,
+      "name_zh": "宫本武藏",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12037,
+        "hp": 13635
+      },
+      "name_jp": "宮本武蔵",
+      "name_en": "Miyamoto Musashi"
+    },
+    {
+      "servant_id": 602500,
+      "collection_no": 154,
+      "name_zh": "“山中老人”",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11848,
+        "hp": 13338
+      },
+      "name_jp": "“山の翁”",
+      "name_en": "\"First Hassan\""
+    },
+    {
+      "servant_id": 702400,
+      "collection_no": 155,
+      "name_zh": "谜之女主角X〔Alter〕",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11113,
+        "hp": 14175
+      },
+      "name_jp": "謎のヒロインX〔オルタ〕",
+      "name_en": "Mysterious Heroine X (Alter)"
+    },
+    {
+      "servant_id": 202300,
+      "collection_no": 156,
+      "name_zh": "詹姆斯·莫里亚蒂",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11781,
+        "hp": 13685
+      },
+      "name_jp": "ジェームズ・モリアーティ",
+      "name_en": "James Moriarty"
+    },
+    {
+      "servant_id": 201600,
+      "collection_no": 157,
+      "name_zh": "卫宫〔Alter〕",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8996,
+        "hp": 12250
+      },
+      "name_jp": "エミヤ〔オルタ〕",
+      "name_en": "Emiya (Alter)"
+    },
+    {
+      "servant_id": 1100500,
+      "collection_no": 158,
+      "name_zh": "黑森·罗伯",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10628,
+        "hp": 9949
+      },
+      "name_jp": "ヘシアン・ロボ",
+      "name_en": "Hessian Lobo"
+    },
+    {
+      "servant_id": 602600,
+      "collection_no": 159,
+      "name_zh": "燕青",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8661,
+        "hp": 11637
+      },
+      "name_jp": "燕青",
+      "name_en": "Yan Qing"
+    },
+    {
+      "servant_id": 102900,
+      "collection_no": 160,
+      "name_zh": "亚瑟·潘德拉贡〔Prototype〕",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 13975
+      },
+      "name_jp": "アーサー・ペンドラゴン〔プロトタイプ〕",
+      "name_en": "Arthur Pendragon (Prototype)"
+    },
+    {
+      "servant_id": 702500,
+      "collection_no": 161,
+      "name_zh": "土方岁三",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12089,
+        "hp": 12028
+      },
+      "name_jp": "土方歳三",
+      "name_en": "Hijikata Toshizo"
+    },
+    {
+      "servant_id": 702600,
+      "collection_no": 162,
+      "name_zh": "茶茶",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8945,
+        "hp": 11025
+      },
+      "name_jp": "茶々",
+      "name_en": "Chacha"
+    },
+    {
+      "servant_id": 1000200,
+      "collection_no": 163,
+      "name_zh": "Meltryllis",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11692,
+        "hp": 13402
+      },
+      "name_jp": "メルトリリス",
+      "name_en": "Meltryllis"
+    },
+    {
+      "servant_id": 1000100,
+      "collection_no": 164,
+      "name_zh": "Passionlip",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10299,
+        "hp": 10901
+      },
+      "name_jp": "パッションリップ",
+      "name_en": "Passionlip"
+    },
+    {
+      "servant_id": 103000,
+      "collection_no": 165,
+      "name_zh": "铃鹿御前",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9544,
+        "hp": 11753
+      },
+      "name_jp": "鈴鹿御前",
+      "name_en": "Suzuka Gozen"
+    },
+    {
+      "servant_id": 2300100,
+      "collection_no": 166,
+      "name_zh": "BB",
+      "class": "MoonCancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8197,
+        "hp": 13643
+      },
+      "name_jp": "ＢＢ",
+      "name_en": "BB"
+    },
+    {
+      "servant_id": 1000300,
+      "collection_no": 167,
+      "name_zh": "瞑生院祈荒",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11668,
+        "hp": 14606
+      },
+      "name_jp": "殺生院キアラ",
+      "name_en": "Sessyoin Kiara"
+    },
+    {
+      "servant_id": 503000,
+      "collection_no": 169,
+      "name_zh": "山鲁佐德",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9212,
+        "hp": 15846
+      },
+      "name_jp": "シェヘラザード",
+      "name_en": "Scheherazade"
+    },
+    {
+      "servant_id": 602700,
+      "collection_no": 170,
+      "name_zh": "周照",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8981,
+        "hp": 10942
+      },
+      "name_jp": "武則天",
+      "name_en": "Wu Zetian"
+    },
+    {
+      "servant_id": 702700,
+      "collection_no": 171,
+      "name_zh": "彭忒西勒亚",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10502,
+        "hp": 10175
+      },
+      "name_jp": "ペンテシレイア",
+      "name_en": "Penthesilea"
+    },
+    {
+      "servant_id": 402500,
+      "collection_no": 172,
+      "name_zh": "克里斯托弗·哥伦布",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6552,
+        "hp": 9600
+      },
+      "name_jp": "クリストファー・コロンブス",
+      "name_en": "Christopher Columbus"
+    },
+    {
+      "servant_id": 900500,
+      "collection_no": 173,
+      "name_zh": "夏洛克·福尔摩斯",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11495,
+        "hp": 13365
+      },
+      "name_jp": "シャーロック・ホームズ",
+      "name_en": "Sherlock Holmes"
+    },
+    {
+      "servant_id": 702800,
+      "collection_no": 174,
+      "name_zh": "保罗·班扬",
+      "class": "Berserker",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 6044,
+        "hp": 6196
+      },
+      "name_jp": "ポール・バニヤン",
+      "name_en": "Paul Bunyan"
+    },
+    {
+      "servant_id": 503200,
+      "collection_no": 175,
+      "name_zh": "尼禄·克劳狄乌斯",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10857,
+        "hp": 13685
+      },
+      "name_jp": "ネロ・クラウディウス",
+      "name_en": "Nero Claudius (Caster)"
+    },
+    {
+      "servant_id": 103100,
+      "collection_no": 176,
+      "name_zh": "弗兰肯斯坦",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9353,
+        "hp": 11993
+      },
+      "name_jp": "フランケンシュタイン",
+      "name_en": "Frankenstein (Saber)"
+    },
+    {
+      "servant_id": 602800,
+      "collection_no": 177,
+      "name_zh": "尼托克丽丝",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8812,
+        "hp": 11518
+      },
+      "name_jp": "ニトクリス",
+      "name_en": "Nitocris (Assassin)"
+    },
+    {
+      "servant_id": 702900,
+      "collection_no": 178,
+      "name_zh": "织田信长",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10146,
+        "hp": 10023
+      },
+      "name_jp": "織田信長",
+      "name_en": "Oda Nobunaga (Berserker)"
+    },
+    {
+      "servant_id": 402700,
+      "collection_no": 179,
+      "name_zh": "阿尔托莉雅·潘德拉贡〔Alter〕",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10776,
+        "hp": 14256
+      },
+      "name_jp": "アルトリア・ペンドラゴン〔オルタ〕",
+      "name_en": "Altria Pendragon Alter (Rider)"
+    },
+    {
+      "servant_id": 202800,
+      "collection_no": 180,
+      "name_zh": "海伦娜·布拉瓦茨基",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9446,
+        "hp": 11404
+      },
+      "name_jp": "エレナ・ブラヴァツキー",
+      "name_en": "Helena Blavatsky (Archer)"
+    },
+    {
+      "servant_id": 302900,
+      "collection_no": 181,
+      "name_zh": "源赖光",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9168,
+        "hp": 12112
+      },
+      "name_jp": "源頼光",
+      "name_en": "Minamoto-no-Raikou (Lancer)"
+    },
+    {
+      "servant_id": 402600,
+      "collection_no": 182,
+      "name_zh": "伊什塔尔",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9603,
+        "hp": 10692
+      },
+      "name_jp": "イシュタル",
+      "name_en": "Ishtar (Rider)"
+    },
+    {
+      "servant_id": 303000,
+      "collection_no": 183,
+      "name_zh": "帕尔瓦蒂",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8127,
+        "hp": 13253
+      },
+      "name_jp": "パールヴァティー",
+      "name_en": "Pārvatī"
+    },
+    {
+      "servant_id": 202100,
+      "collection_no": 184,
+      "name_zh": "巴御前",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9946,
+        "hp": 10804
+      },
+      "name_jp": "巴御前",
+      "name_en": "Tomoe Gozen"
+    },
+    {
+      "servant_id": 602900,
+      "collection_no": 185,
+      "name_zh": "望月千代女",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8510,
+        "hp": 11637
+      },
+      "name_jp": "望月千代女",
+      "name_en": "Mochizuki Chiyome"
+    },
+    {
+      "servant_id": 301400,
+      "collection_no": 186,
+      "name_zh": "宝藏院胤舜",
+      "class": "Lancer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6791,
+        "hp": 9996
+      },
+      "name_jp": "宝蔵院胤舜",
+      "name_en": "Houzouin Inshun"
+    },
+    {
+      "servant_id": 103200,
+      "collection_no": 187,
+      "name_zh": "柳生但马守宗矩",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9999,
+        "hp": 11135
+      },
+      "name_jp": "柳生但馬守宗矩",
+      "name_en": "Yagyu Tajima-no-kami Munenori"
+    },
+    {
+      "servant_id": 603000,
+      "collection_no": 188,
+      "name_zh": "加藤段藏",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8935,
+        "hp": 11055
+      },
+      "name_jp": "加藤段蔵",
+      "name_en": "Katou \"Black Kite\" Danzo"
+    },
+    {
+      "servant_id": 603100,
+      "collection_no": 189,
+      "name_zh": "刑部姬",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10824,
+        "hp": 13822
+      },
+      "name_jp": "刑部姫",
+      "name_en": "Osakabehime"
+    },
+    {
+      "servant_id": 1000400,
+      "collection_no": 190,
+      "name_zh": "机械伊丽亲",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9997,
+        "hp": 10901
+      },
+      "name_jp": "メカエリチャン",
+      "name_en": "Mecha Eli-chan"
+    },
+    {
+      "servant_id": 1000500,
+      "collection_no": 191,
+      "name_zh": "机械伊丽亲Ⅱ号机",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9997,
+        "hp": 10901
+      },
+      "name_jp": "メカエリチャンⅡ号機",
+      "name_en": "Mecha Eli-chan Mk.II"
+    },
+    {
+      "servant_id": 503300,
+      "collection_no": 192,
+      "name_zh": "喀耳刻",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8671,
+        "hp": 12250
+      },
+      "name_jp": "キルケー",
+      "name_en": "Circe"
+    },
+    {
+      "servant_id": 303100,
+      "collection_no": 193,
+      "name_zh": "莲偶",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9284,
+        "hp": 12112
+      },
+      "name_jp": "哪吒",
+      "name_en": "Nezha"
+    },
+    {
+      "servant_id": 503400,
+      "collection_no": 194,
+      "name_zh": "示巴女王",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8629,
+        "hp": 12127
+      },
+      "name_jp": "シバの女王",
+      "name_en": "Queen of Sheba"
+    },
+    {
+      "servant_id": 2500100,
+      "collection_no": 195,
+      "name_zh": "阿比盖尔·威廉姆斯",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12100,
+        "hp": 13770
+      },
+      "name_jp": "アビゲイル・ウィリアムズ",
+      "name_en": "Abigail Williams"
+    },
+    {
+      "servant_id": 303200,
+      "collection_no": 196,
+      "name_zh": "埃列什基伽勒",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10343,
+        "hp": 16065
+      },
+      "name_jp": "エレシュキガル",
+      "name_en": "Ereshkigal"
+    },
+    {
+      "servant_id": 202200,
+      "collection_no": 197,
+      "name_zh": "阿蒂拉·the·San〔ta〕",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9759,
+        "hp": 11637
+      },
+      "name_jp": "アルテラ・ザ・サン〔タ〕",
+      "name_en": "Attila the San(ta)"
+    },
+    {
+      "servant_id": 2500200,
+      "collection_no": 198,
+      "name_zh": "葛饰北斋",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12100,
+        "hp": 13230
+      },
+      "name_jp": "葛飾北斎",
+      "name_en": "Katsushika Hokusai"
+    },
+    {
+      "servant_id": 603200,
+      "collection_no": 199,
+      "name_zh": "塞弥拉弥斯",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11309,
+        "hp": 13266
+      },
+      "name_jp": "セミラミス",
+      "name_en": "Semiramis"
+    },
+    {
+      "servant_id": 202900,
+      "collection_no": 200,
+      "name_zh": "浅上藤乃",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10299,
+        "hp": 11025
+      },
+      "name_jp": "浅上藤乃",
+      "name_en": "Asagami Fujino"
+    },
+    {
+      "servant_id": 503500,
+      "collection_no": 201,
+      "name_zh": "阿纳斯塔西娅",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10546,
+        "hp": 14259
+      },
+      "name_jp": "アナスタシア",
+      "name_en": "Anastasia"
+    },
+    {
+      "servant_id": 703000,
+      "collection_no": 202,
+      "name_zh": "阿塔兰忒〔Alter〕",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9806,
+        "hp": 10634
+      },
+      "name_jp": "アタランテ〔オルタ〕",
+      "name_en": "Atalante (Alter)"
+    },
+    {
+      "servant_id": 503600,
+      "collection_no": 203,
+      "name_zh": "阿维斯布隆",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6376,
+        "hp": 9981
+      },
+      "name_jp": "アヴィケブロン",
+      "name_en": "Avicebron"
+    },
+    {
+      "servant_id": 1100600,
+      "collection_no": 204,
+      "name_zh": "安东尼奥·萨列里",
+      "class": "Avenger",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 8125,
+        "hp": 7840
+      },
+      "name_jp": "アントニオ・サリエリ",
+      "name_en": "Antonio Salieri"
+    },
+    {
+      "servant_id": 402800,
+      "collection_no": 205,
+      "name_zh": "伊凡雷帝",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11619,
+        "hp": 13284
+      },
+      "name_jp": "イヴァン雷帝",
+      "name_en": "Ivan the Terrible"
+    },
+    {
+      "servant_id": 402900,
+      "collection_no": 206,
+      "name_zh": "阿喀琉斯",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11883,
+        "hp": 13219
+      },
+      "name_jp": "アキレウス",
+      "name_en": "Achilles"
+    },
+    {
+      "servant_id": 203000,
+      "collection_no": 207,
+      "name_zh": "喀戎",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9294,
+        "hp": 12250
+      },
+      "name_jp": "ケイローン",
+      "name_en": "Chiron"
+    },
+    {
+      "servant_id": 503800,
+      "collection_no": 208,
+      "name_zh": "齐格",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8394,
+        "hp": 11288
+      },
+      "name_jp": "ジーク",
+      "name_en": "Sieg"
+    },
+    {
+      "servant_id": 1000700,
+      "collection_no": 209,
+      "name_zh": "冲田总司〔Alter〕",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 12696
+      },
+      "name_jp": "沖田総司〔オルタ〕",
+      "name_en": "Okita Souji (Alter)"
+    },
+    {
+      "servant_id": 603300,
+      "collection_no": 210,
+      "name_zh": "冈田以藏",
+      "class": "Assassin",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6879,
+        "hp": 8844
+      },
+      "name_jp": "岡田以蔵",
+      "name_en": "Okada Izo"
+    },
+    {
+      "servant_id": 403000,
+      "collection_no": 211,
+      "name_zh": "坂本龙马",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8555,
+        "hp": 11880
+      },
+      "name_jp": "坂本龍馬",
+      "name_en": "Sakamoto Ryouma"
+    },
+    {
+      "servant_id": 203100,
+      "collection_no": 212,
+      "name_zh": "拿破仑",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12033,
+        "hp": 13097
+      },
+      "name_jp": "ナポレオン",
+      "name_en": "Napoleon"
+    },
+    {
+      "servant_id": 103300,
+      "collection_no": 213,
+      "name_zh": "齐格鲁德",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 13975
+      },
+      "name_jp": "シグルド",
+      "name_en": "Sigurd"
+    },
+    {
+      "servant_id": 303300,
+      "collection_no": 214,
+      "name_zh": "瓦尔基里",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8037,
+        "hp": 14025
+      },
+      "name_jp": "ワルキューレ",
+      "name_en": "Valkyrie"
+    },
+    {
+      "servant_id": 503900,
+      "collection_no": 215,
+      "name_zh": "斯卡哈·斯卡蒂",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10753,
+        "hp": 14406
+      },
+      "name_jp": "スカサハ＝スカディ",
+      "name_en": "Scáthach-Skadi"
+    },
+    {
+      "servant_id": 203200,
+      "collection_no": 216,
+      "name_zh": "贞德",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10525,
+        "hp": 15743
+      },
+      "name_jp": "ジャンヌ・ダルク",
+      "name_en": "Jeanne d'Arc (Archer)"
+    },
+    {
+      "servant_id": 303400,
+      "collection_no": 217,
+      "name_zh": "茨木童子",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9133,
+        "hp": 12354
+      },
+      "name_jp": "茨木童子",
+      "name_en": "Ibaraki-Douji (Lancer)"
+    },
+    {
+      "servant_id": 603400,
+      "collection_no": 218,
+      "name_zh": "牛若丸",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9456,
+        "hp": 10580
+      },
+      "name_jp": "牛若丸",
+      "name_en": "Ushiwakamaru (Assassin)"
+    },
+    {
+      "servant_id": 703100,
+      "collection_no": 219,
+      "name_zh": "贞德〔Alter〕",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10298,
+        "hp": 9922
+      },
+      "name_jp": "ジャンヌ・ダルク〔オルタ〕",
+      "name_en": "Jeanne d'Arc Alter (Berserker)"
+    },
+    {
+      "servant_id": 2300200,
+      "collection_no": 220,
+      "name_zh": "BB",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11182,
+        "hp": 14812
+      },
+      "name_jp": "ＢＢ",
+      "name_en": "BB"
+    },
+    {
+      "servant_id": 103400,
+      "collection_no": 221,
+      "name_zh": "女王梅芙",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8017,
+        "hp": 13609
+      },
+      "name_jp": "女王メイヴ",
+      "name_en": "Medb (Saber)"
+    },
+    {
+      "servant_id": 2500300,
+      "collection_no": 222,
+      "name_zh": "谜之女主角XX",
+      "class": "Foreigner",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9751,
+        "hp": 11250
+      },
+      "name_jp": "謎のヒロインXX",
+      "name_en": "Mysterious Heroine XX"
+    },
+    {
+      "servant_id": 103500,
+      "collection_no": 223,
+      "name_zh": "迪尔姆德·奥迪那",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10048,
+        "hp": 11362
+      },
+      "name_jp": "ディルムッド・オディナ",
+      "name_en": "Diarmuid Ua Duibhne"
+    },
+    {
+      "servant_id": 1000800,
+      "collection_no": 224,
+      "name_zh": "志度内",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11668,
+        "hp": 13965
+      },
+      "name_jp": "シトナイ",
+      "name_en": "Sitonai"
+    },
+    {
+      "servant_id": 504000,
+      "collection_no": 225,
+      "name_zh": "酒吞童子",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9538,
+        "hp": 11025
+      },
+      "name_jp": "酒呑童子",
+      "name_en": "Shuten-Douji (Caster)"
+    },
+    {
+      "servant_id": 703200,
+      "collection_no": 226,
+      "name_zh": "重瞳",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11613,
+        "hp": 13770
+      },
+      "name_jp": "項羽",
+      "name_en": "Xiang Yu"
+    },
+    {
+      "servant_id": 103600,
+      "collection_no": 227,
+      "name_zh": "兰陵王",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9112,
+        "hp": 12625
+      },
+      "name_jp": "蘭陵王",
+      "name_en": "Prince of Lan Ling"
+    },
+    {
+      "servant_id": 303500,
+      "collection_no": 228,
+      "name_zh": "忠贞",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8295,
+        "hp": 13387
+      },
+      "name_jp": "秦良玉",
+      "name_en": "Qin Liangyu"
+    },
+    {
+      "servant_id": 900600,
+      "collection_no": 229,
+      "name_zh": "祖政",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9977,
+        "hp": 15828
+      },
+      "name_jp": "始皇帝",
+      "name_en": "Qin Shi Huang"
+    },
+    {
+      "servant_id": 603500,
+      "collection_no": 230,
+      "name_zh": "雏罂",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 7970,
+        "hp": 13389
+      },
+      "name_jp": "虞美人",
+      "name_en": "Yu Mei-ren"
+    },
+    {
+      "servant_id": 403100,
+      "collection_no": 231,
+      "name_zh": "丹驹",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6434,
+        "hp": 10483
+      },
+      "name_jp": "赤兎馬",
+      "name_en": "Red Hare"
+    },
+    {
+      "servant_id": 303600,
+      "collection_no": 232,
+      "name_zh": "布拉达曼特",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10833,
+        "hp": 15682
+      },
+      "name_jp": "ブラダマンテ",
+      "name_en": "Bradamante"
+    },
+    {
+      "servant_id": 900700,
+      "collection_no": 233,
+      "name_zh": "魁札尔·科亚特尔〔桑巴／圣诞〕",
+      "class": "Ruler",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9687,
+        "hp": 11306
+      },
+      "name_jp": "ケツァル・コアトル〔サンバ／サンタ〕",
+      "name_en": "Quetzalcoatl (Samba/Santa)"
+    },
+    {
+      "servant_id": 103700,
+      "collection_no": 234,
+      "name_zh": "红阎魔",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11607,
+        "hp": 13960
+      },
+      "name_jp": "紅閻魔",
+      "name_en": "Beni-Enma"
+    },
+    {
+      "servant_id": 603600,
+      "collection_no": 235,
+      "name_zh": "李书文",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11470,
+        "hp": 12568
+      },
+      "name_jp": "李書文",
+      "name_en": "Li Shuwen"
+    },
+    {
+      "servant_id": 504100,
+      "collection_no": 236,
+      "name_zh": "美游·艾德费尔特",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8629,
+        "hp": 12005
+      },
+      "name_jp": "美遊・エーデルフェルト",
+      "name_en": "Miyu Edelfelt"
+    },
+    {
+      "servant_id": 504200,
+      "collection_no": 237,
+      "name_zh": "紫式部",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11374,
+        "hp": 12833
+      },
+      "name_jp": "紫式部",
+      "name_en": "Murasaki Shikibu"
+    },
+    {
+      "servant_id": 1000900,
+      "collection_no": 238,
+      "name_zh": "Kingprotea",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12835,
+        "hp": 13338
+      },
+      "name_jp": "キングプロテア",
+      "name_en": "Kingprotea"
+    },
+    {
+      "servant_id": 603700,
+      "collection_no": 239,
+      "name_zh": "迦摩",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11528,
+        "hp": 12889
+      },
+      "name_jp": "カーマ",
+      "name_en": "Kama"
+    },
+    {
+      "servant_id": 403200,
+      "collection_no": 241,
+      "name_zh": "莱妮丝",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11427,
+        "hp": 13543
+      },
+      "name_jp": "司馬懿〔ライネス〕",
+      "name_en": "Sima Yi (Reines)"
+    },
+    {
+      "servant_id": 900800,
+      "collection_no": 242,
+      "name_zh": "阿斯特赖亚",
+      "class": "Ruler",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9734,
+        "hp": 11531
+      },
+      "name_jp": "アストライア",
+      "name_en": "Astraea"
+    },
+    {
+      "servant_id": 603900,
+      "collection_no": 243,
+      "name_zh": "格蕾",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9456,
+        "hp": 10580
+      },
+      "name_jp": "グレイ",
+      "name_en": "Gray"
+    },
+    {
+      "servant_id": 2300300,
+      "collection_no": 244,
+      "name_zh": "伟大的石像神",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9166,
+        "hp": 17844
+      },
+      "name_jp": "大いなる石像神",
+      "name_en": "Great Stone Statue God"
+    },
+    {
+      "servant_id": 103900,
+      "collection_no": 245,
+      "name_zh": "拉克什米·芭伊",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9949,
+        "hp": 11362
+      },
+      "name_jp": "ラクシュミー・バーイー",
+      "name_en": "Lakshmi Bai"
+    },
+    {
+      "servant_id": 203400,
+      "collection_no": 246,
+      "name_zh": "威廉·退尔",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7384,
+        "hp": 9310
+      },
+      "name_jp": "ウィリアム・テル",
+      "name_en": "William Tell"
+    },
+    {
+      "servant_id": 703300,
+      "collection_no": 247,
+      "name_zh": "阿周那〔Alter〕",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11669,
+        "hp": 13837
+      },
+      "name_jp": "アルジュナ〔オルタ〕",
+      "name_en": "Arjuna (Alter)"
+    },
+    {
+      "servant_id": 203300,
+      "collection_no": 248,
+      "name_zh": "马嘶",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10249,
+        "hp": 11245
+      },
+      "name_jp": "アシュヴァッターマン",
+      "name_en": "Aśvatthāman"
+    },
+    {
+      "servant_id": 504300,
+      "collection_no": 249,
+      "name_zh": "阿斯克勒庇俄斯",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6376,
+        "hp": 10084
+      },
+      "name_jp": "アスクレピオス",
+      "name_en": "Asclepius"
+    },
+    {
+      "servant_id": 1100700,
+      "collection_no": 250,
+      "name_zh": "织田信长",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12641,
+        "hp": 11761
+      },
+      "name_jp": "織田信長",
+      "name_en": "Oda Nobunaga"
+    },
+    {
+      "servant_id": 703500,
+      "collection_no": 251,
+      "name_zh": "森长可",
+      "class": "Berserker",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7732,
+        "hp": 8019
+      },
+      "name_jp": "森長可",
+      "name_en": "Mori Nagayoshi"
+    },
+    {
+      "servant_id": 303800,
+      "collection_no": 252,
+      "name_zh": "长尾景虎",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9617,
+        "hp": 11360
+      },
+      "name_jp": "長尾景虎",
+      "name_en": "Nagao Kagetora"
+    },
+    {
+      "servant_id": 403500,
+      "collection_no": 253,
+      "name_zh": "莱昂纳多·达·芬奇",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10883,
+        "hp": 14112
+      },
+      "name_jp": "レオナルド・ダ・ヴィンチ",
+      "name_en": "Leonardo da Vinci"
+    },
+    {
+      "servant_id": 103800,
+      "collection_no": 254,
+      "name_zh": "伊阿宋",
+      "class": "Saber",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5457,
+        "hp": 7575
+      },
+      "name_jp": "イアソン",
+      "name_en": "Jason"
+    },
+    {
+      "servant_id": 203500,
+      "collection_no": 255,
+      "name_zh": "帕里斯",
+      "class": "Archer",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6523,
+        "hp": 7834
+      },
+      "name_jp": "パリス",
+      "name_en": "Paris"
+    },
+    {
+      "servant_id": 303900,
+      "collection_no": 256,
+      "name_zh": "加雷斯",
+      "class": "Lancer",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 5413,
+        "hp": 9537
+      },
+      "name_jp": "ガレス",
+      "name_en": "Gareth"
+    },
+    {
+      "servant_id": 403400,
+      "collection_no": 257,
+      "name_zh": "巴沙洛缪·罗伯茨",
+      "class": "Rider",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5461,
+        "hp": 6720
+      },
+      "name_jp": "バーソロミュー・ロバーツ",
+      "name_en": "Bartholomew Roberts"
+    },
+    {
+      "servant_id": 504400,
+      "collection_no": 258,
+      "name_zh": "陈宫",
+      "class": "Caster",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6119,
+        "hp": 7755
+      },
+      "name_jp": "陳宮",
+      "name_en": "Chen Gong"
+    },
+    {
+      "servant_id": 603800,
+      "collection_no": 259,
+      "name_zh": "夏洛特·科黛",
+      "class": "Assassin",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5488,
+        "hp": 6220
+      },
+      "name_jp": "シャルロット・コルデー",
+      "name_en": "Charlotte Corday"
+    },
+    {
+      "servant_id": 703400,
+      "collection_no": 260,
+      "name_zh": "莎乐美",
+      "class": "Berserker",
+      "rarity": 2,
+      "base_stats": {
+        "level": 65,
+        "atk": 6884,
+        "hp": 6885
+      },
+      "name_jp": "サロメ",
+      "name_en": "Salome"
+    },
+    {
+      "servant_id": 703600,
+      "collection_no": 261,
+      "name_zh": "宫本武藏",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12712,
+        "hp": 12150
+      },
+      "name_jp": "宮本武蔵",
+      "name_en": "Miyamoto Musashi (Berserker)"
+    },
+    {
+      "servant_id": 203600,
+      "collection_no": 262,
+      "name_zh": "刑部姬",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8895,
+        "hp": 12476
+      },
+      "name_jp": "刑部姫",
+      "name_en": "Osakabehime (Archer)"
+    },
+    {
+      "servant_id": 403600,
+      "collection_no": 263,
+      "name_zh": "卡米拉",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9651,
+        "hp": 10476
+      },
+      "name_jp": "カーミラ",
+      "name_en": "Carmilla (Rider)"
+    },
+    {
+      "servant_id": 104000,
+      "collection_no": 264,
+      "name_zh": "葛饰北斋",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9389,
+        "hp": 11873
+      },
+      "name_jp": "葛飾北斎",
+      "name_en": "Katsushika Hokusai (Saber)"
+    },
+    {
+      "servant_id": 900900,
+      "collection_no": 265,
+      "name_zh": "阿尔托莉雅·潘德拉贡",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9593,
+        "hp": 16912
+      },
+      "name_jp": "アルトリア・ペンドラゴン",
+      "name_en": "Altria Pendragon (Ruler)"
+    },
+    {
+      "servant_id": 304000,
+      "collection_no": 266,
+      "name_zh": "谜之Alterego·Λ",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9261,
+        "hp": 11749
+      },
+      "name_jp": "謎のアルターエゴ・Λ",
+      "name_en": "Mysterious Alter Ego Λ"
+    },
+    {
+      "servant_id": 604000,
+      "collection_no": 267,
+      "name_zh": "冲田·J·总司",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9337,
+        "hp": 10366
+      },
+      "name_jp": "オキタ・Ｊ・ソウジ",
+      "name_en": "Okita J. Souji"
+    },
+    {
+      "servant_id": 1100900,
+      "collection_no": 268,
+      "name_zh": "太空伊什塔尔",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12612,
+        "hp": 13041
+      },
+      "name_jp": "スペース・イシュタル",
+      "name_en": "Space Ishtar"
+    },
+    {
+      "servant_id": 203700,
+      "collection_no": 269,
+      "name_zh": "灾星简",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8996,
+        "hp": 12495
+      },
+      "name_jp": "カラミティ・ジェーン",
+      "name_en": "Calamity Jane"
+    },
+    {
+      "servant_id": 104100,
+      "collection_no": 270,
+      "name_zh": "阿斯托尔福",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11694,
+        "hp": 14248
+      },
+      "name_jp": "アストルフォ",
+      "name_en": "Astolfo (Saber)"
+    },
+    {
+      "servant_id": 203900,
+      "collection_no": 271,
+      "name_zh": "南丁格尔〔圣诞〕",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9858,
+        "hp": 11080
+      },
+      "name_jp": "ナイチンゲール〔サンタ〕",
+      "name_en": "Florence Nightingale (Santa)"
+    },
+    {
+      "servant_id": 203800,
+      "collection_no": 272,
+      "name_zh": "超人俄里翁",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12557,
+        "hp": 13494
+      },
+      "name_jp": "超人オリオン",
+      "name_en": "Super Orion"
+    },
+    {
+      "servant_id": 403900,
+      "collection_no": 273,
+      "name_zh": "曼迪卡尔多",
+      "class": "Rider",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6756,
+        "hp": 9600
+      },
+      "name_jp": "マンドリカルド",
+      "name_en": "Mandricardo"
+    },
+    {
+      "servant_id": 404000,
+      "collection_no": 274,
+      "name_zh": "欧罗巴",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11737,
+        "hp": 12571
+      },
+      "name_jp": "エウロペ",
+      "name_en": "Europa"
+    },
+    {
+      "servant_id": 2500400,
+      "collection_no": 275,
+      "name_zh": "琰女",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12342,
+        "hp": 13365
+      },
+      "name_jp": "楊貴妃",
+      "name_en": "Yang Guifei"
+    },
+    {
+      "servant_id": 204000,
+      "collection_no": 276,
+      "name_zh": "清少纳言",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12218,
+        "hp": 12965
+      },
+      "name_jp": "清少納言",
+      "name_en": "Sei Shounagon"
+    },
+    {
+      "servant_id": 403800,
+      "collection_no": 277,
+      "name_zh": "奥德修斯",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11795,
+        "hp": 13284
+      },
+      "name_jp": "オデュッセウス",
+      "name_en": "Odysseus"
+    },
+    {
+      "servant_id": 104200,
+      "collection_no": 278,
+      "name_zh": "狄俄斯库里",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11840,
+        "hp": 14824
+      },
+      "name_jp": "ディオスクロイ",
+      "name_en": "Dioscuri"
+    },
+    {
+      "servant_id": 304100,
+      "collection_no": 279,
+      "name_zh": "凯妮斯",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9896,
+        "hp": 11532
+      },
+      "name_jp": "カイニス",
+      "name_en": "Caenis"
+    },
+    {
+      "servant_id": 304200,
+      "collection_no": 280,
+      "name_zh": "罗穆路斯·奎里努斯",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12273,
+        "hp": 13632
+      },
+      "name_jp": "ロムルス＝クィリヌス",
+      "name_en": "Romulus=Quirinus"
+    },
+    {
+      "servant_id": 2500500,
+      "collection_no": 281,
+      "name_zh": "旅行者",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10450,
+        "hp": 15592
+      },
+      "name_jp": "ボイジャー",
+      "name_en": "Voyager"
+    },
+    {
+      "servant_id": 703700,
+      "collection_no": 282,
+      "name_zh": "鬼女红叶",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9177,
+        "hp": 11250
+      },
+      "name_jp": "鬼女紅葉",
+      "name_en": "Kijyo Koyo"
+    },
+    {
+      "servant_id": 304300,
+      "collection_no": 283,
+      "name_zh": "宇津见绘里濑",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9122,
+        "hp": 11991
+      },
+      "name_jp": "宇津見エリセ",
+      "name_en": "Utsumi Erice"
+    },
+    {
+      "servant_id": 504500,
+      "collection_no": 284,
+      "name_zh": "阿尔托莉雅·卡斯特",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10546,
+        "hp": 14406
+      },
+      "name_jp": "アルトリア・キャスター",
+      "name_en": "Altria Caster"
+    },
+    {
+      "servant_id": 2300400,
+      "collection_no": 285,
+      "name_zh": "杀生院祈荒",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11128,
+        "hp": 15336
+      },
+      "back": "backs/杀生院祈荒(MoonCancer).png",
+      "name_jp": "殺生院キアラ",
+      "name_en": "Sessyoin Kiara (Moon Cancer)"
+    },
+    {
+      "servant_id": 204200,
+      "collection_no": 286,
+      "name_zh": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10098,
+        "hp": 10914
+      },
+      "name_jp": "イリヤスフィール・フォン・アインツベルン",
+      "name_en": "Illyasviel von Einzbern (Archer)"
+    },
+    {
+      "servant_id": 703800,
+      "collection_no": 287,
+      "name_zh": "布伦希尔德",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10197,
+        "hp": 10023
+      },
+      "name_jp": "ブリュンヒルデ",
+      "name_en": "Brynhild (Berserker)"
+    },
+    {
+      "servant_id": 304400,
+      "collection_no": 288,
+      "name_zh": "雏罂",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9896,
+        "hp": 11245
+      },
+      "name_jp": "虞美人",
+      "name_en": "Yu Mei-ren (Lancer)"
+    },
+    {
+      "servant_id": 2500700,
+      "collection_no": 289,
+      "name_zh": "阿比盖尔·威廉姆斯〔夏〕",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11781,
+        "hp": 14250
+      },
+      "name_jp": "アビゲイル・ウィリアムズ〔夏〕",
+      "name_en": "Abigail Williams (Summer)"
+    },
+    {
+      "servant_id": 104500,
+      "collection_no": 290,
+      "name_zh": "巴御前",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9544,
+        "hp": 12233
+      },
+      "name_jp": "巴御前",
+      "name_en": "Tomoe Gozen (Saber)"
+    },
+    {
+      "servant_id": 404100,
+      "collection_no": 291,
+      "name_zh": "紫式部",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8730,
+        "hp": 11880
+      },
+      "name_jp": "紫式部",
+      "name_en": "Murasaki Shikibu (Rider)"
+    },
+    {
+      "servant_id": 901000,
+      "collection_no": 292,
+      "name_zh": "卑弥呼",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10659,
+        "hp": 15000
+      },
+      "name_jp": "卑弥呼",
+      "name_en": "Himiko"
+    },
+    {
+      "servant_id": 104400,
+      "collection_no": 293,
+      "name_zh": "斋藤一",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9425,
+        "hp": 11873
+      },
+      "name_jp": "斎藤一",
+      "name_en": "Saito Hajime"
+    },
+    {
+      "servant_id": 204100,
+      "collection_no": 294,
+      "name_zh": "织田信胜",
+      "class": "Archer",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5116,
+        "hp": 7563
+      },
+      "name_jp": "織田信勝",
+      "name_en": "Oda Nobukatsu"
+    },
+    {
+      "servant_id": 2500600,
+      "collection_no": 295,
+      "name_zh": "梵高",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11220,
+        "hp": 15000
+      },
+      "name_jp": "ヴァン・ゴッホ",
+      "name_en": "Van Gogh"
+    },
+    {
+      "servant_id": 403700,
+      "collection_no": 296,
+      "name_zh": "尼莫",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11427,
+        "hp": 13680
+      },
+      "name_jp": "ネモ",
+      "name_en": "Nemo"
+    },
+    {
+      "servant_id": 1001000,
+      "collection_no": 297,
+      "name_zh": "芦屋道满",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12252,
+        "hp": 13266
+      },
+      "name_jp": "蘆屋道満",
+      "name_en": "Ashiya Douman"
+    },
+    {
+      "servant_id": 104700,
+      "collection_no": 298,
+      "name_zh": "渡边纲",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10123,
+        "hp": 11248
+      },
+      "name_jp": "渡辺綱",
+      "name_en": "Watanabe-no-Tsuna"
+    },
+    {
+      "servant_id": 104600,
+      "collection_no": 299,
+      "name_zh": "伊吹童子",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12709,
+        "hp": 13498
+      },
+      "name_jp": "伊吹童子",
+      "name_en": "Ibuki-Douji"
+    },
+    {
+      "servant_id": 304600,
+      "collection_no": 300,
+      "name_zh": "弗栗多",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12332,
+        "hp": 13632
+      },
+      "name_jp": "ヴリトラ",
+      "name_en": "Vritra"
+    },
+    {
+      "servant_id": 104800,
+      "collection_no": 301,
+      "name_zh": "迦尔纳〔圣诞〕",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9180,
+        "hp": 12877
+      },
+      "name_jp": "カルナ〔サンタ〕",
+      "name_en": "Karna (Santa)"
+    },
+    {
+      "servant_id": 104900,
+      "collection_no": 302,
+      "name_zh": "千子村正",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11373,
+        "hp": 14680
+      },
+      "name_jp": "千子村正",
+      "name_en": "Senji Muramasa"
+    },
+    {
+      "servant_id": 1101000,
+      "collection_no": 303,
+      "name_zh": "平景清",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12705,
+        "hp": 12117
+      },
+      "name_jp": "平景清",
+      "name_en": "Taira-no-Kagekiyo"
+    },
+    {
+      "servant_id": 604100,
+      "collection_no": 304,
+      "name_zh": "鬼一法眼",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9434,
+        "hp": 11168
+      },
+      "name_jp": "鬼一法眼",
+      "name_en": "Kiichi Hogen"
+    },
+    {
+      "servant_id": 901100,
+      "collection_no": 305,
+      "name_zh": "阿摩耳〔卡莲〕",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11351,
+        "hp": 13837
+      },
+      "name_jp": "アムール〔カレン〕",
+      "name_en": "Amor (Caren)"
+    },
+    {
+      "servant_id": 703900,
+      "collection_no": 306,
+      "name_zh": "伽拉忒亚",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11414,
+        "hp": 14040
+      },
+      "name_jp": "ガラテア",
+      "name_en": "Galatea"
+    },
+    {
+      "servant_id": 504600,
+      "collection_no": 307,
+      "name_zh": "克莱恩小姐",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 9749,
+        "hp": 14971
+      },
+      "name_jp": "ミス・クレーン",
+      "name_en": "Miss Crane"
+    },
+    {
+      "servant_id": 2500800,
+      "collection_no": 308,
+      "name_zh": "谜之偶像X〔Alter〕",
+      "class": "Foreigner",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9045,
+        "hp": 12375
+      },
+      "name_jp": "謎のアイドルX〔オルタ〕",
+      "name_en": "Mysterious Idol X (Alter)"
+    },
+    {
+      "servant_id": 704000,
+      "collection_no": 309,
+      "name_zh": "摩根",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12193,
+        "hp": 12440
+      },
+      "name_jp": "モルガン",
+      "name_en": "Morgan"
+    },
+    {
+      "servant_id": 105000,
+      "collection_no": 310,
+      "name_zh": "妖精骑士高文",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8721,
+        "hp": 13521
+      },
+      "name_jp": "妖精騎士ガウェイン",
+      "name_en": "Tam Lin Gawain"
+    },
+    {
+      "servant_id": 204300,
+      "collection_no": 311,
+      "name_zh": "妖精骑士崔斯坦",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9455,
+        "hp": 12127
+      },
+      "name_jp": "妖精騎士トリスタン",
+      "name_en": "Tam Lin Tristan"
+    },
+    {
+      "servant_id": 304800,
+      "collection_no": 312,
+      "name_zh": "妖精骑士兰斯洛特",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12154,
+        "hp": 14114
+      },
+      "name_jp": "妖精騎士ランスロット",
+      "name_en": "Tam Lin Lancelot"
+    },
+    {
+      "servant_id": 304700,
+      "collection_no": 313,
+      "name_zh": "珀西瓦尔",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9168,
+        "hp": 12112
+      },
+      "name_jp": "パーシヴァル",
+      "name_en": "Percival"
+    },
+    {
+      "servant_id": 604200,
+      "collection_no": 314,
+      "name_zh": "光之高扬斯卡娅",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11616,
+        "hp": 13081
+      },
+      "name_jp": "光のコヤンスカヤ",
+      "name_en": "Koyanskaya of Light"
+    },
+    {
+      "servant_id": 404200,
+      "collection_no": 315,
+      "name_zh": "哈贝特洛特",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8642,
+        "hp": 11760
+      },
+      "name_jp": "ハベトロット",
+      "name_en": "Habetrot"
+    },
+    {
+      "servant_id": 2800100,
+      "collection_no": 316,
+      "name_zh": "奥伯龙",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11810,
+        "hp": 13266
+      },
+      "name_jp": "オベロン",
+      "name_en": "Oberon"
+    },
+    {
+      "servant_id": 105100,
+      "collection_no": 317,
+      "name_zh": "冲田总司〔Alter〕",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 13635
+      },
+      "name_jp": "沖田総司〔オルタ〕",
+      "name_en": "Okita Souji Alter (Saber)"
+    },
+    {
+      "servant_id": 204400,
+      "collection_no": 318,
+      "name_zh": "阿纳斯塔西娅＆维",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9542,
+        "hp": 11288
+      },
+      "name_jp": "アナスタシア＆ヴィイ",
+      "name_en": "Anastasia & Viy"
+    },
+    {
+      "servant_id": 504800,
+      "collection_no": 319,
+      "name_zh": "夏洛特·科黛",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8417,
+        "hp": 11882
+      },
+      "name_jp": "シャルロット・コルデー",
+      "name_en": "Charlotte Corday (Caster)"
+    },
+    {
+      "servant_id": 901200,
+      "collection_no": 320,
+      "name_zh": "莱昂纳多·达·芬奇",
+      "class": "Ruler",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9157,
+        "hp": 11756
+      },
+      "name_jp": "レオナルド・ダ・ヴィンチ",
+      "name_en": "Leonardo da Vinci (Ruler)"
+    },
+    {
+      "servant_id": 1101100,
+      "collection_no": 321,
+      "name_zh": "迦摩",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 13213,
+        "hp": 11790
+      },
+      "name_jp": "カーマ",
+      "name_en": "Kama (Avenger)"
+    },
+    {
+      "servant_id": 404500,
+      "collection_no": 322,
+      "name_zh": "凯妮斯",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9506,
+        "hp": 10854
+      },
+      "name_jp": "カイニス",
+      "name_en": "Caenis (Rider)"
+    },
+    {
+      "servant_id": 704100,
+      "collection_no": 323,
+      "name_zh": "清少纳言",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9942,
+        "hp": 9922
+      },
+      "name_jp": "清少納言",
+      "name_en": "Sei Shounagon (Berserker)"
+    },
+    {
+      "servant_id": 2501000,
+      "collection_no": 324,
+      "name_zh": "雅克·德·莫莱",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10868,
+        "hp": 16143
+      },
+      "name_jp": "ジャック・ド・モレー",
+      "name_en": "Jacques de Molay"
+    },
+    {
+      "servant_id": 204500,
+      "collection_no": 325,
+      "name_zh": "芝诺比阿",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9831,
+        "hp": 11695
+      },
+      "name_jp": "ゼノビア",
+      "name_en": "Zenobia"
+    },
+    {
+      "servant_id": 404600,
+      "collection_no": 326,
+      "name_zh": "伊丽莎白·巴托里〔灰姑娘〕",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9166,
+        "hp": 11058
+      },
+      "name_jp": "エリザベート・バートリー〔シンデレラ〕",
+      "name_en": "Elisabeth Báthory (Cinderella)"
+    },
+    {
+      "servant_id": 504900,
+      "collection_no": 327,
+      "name_zh": "出云阿国",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11374,
+        "hp": 12965
+      },
+      "name_jp": "出雲阿国",
+      "name_en": "Izumo-no-Okuni"
+    },
+    {
+      "servant_id": 1101200,
+      "collection_no": 328,
+      "name_zh": "谜之兰丸X",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9872,
+        "hp": 10241
+      },
+      "name_jp": "謎の蘭丸X",
+      "name_en": "Mysterious Ranmaru X"
+    },
+    {
+      "servant_id": 305000,
+      "collection_no": 329,
+      "name_zh": "坂本龙马",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10753,
+        "hp": 15147
+      },
+      "name_jp": "坂本龍馬",
+      "name_en": "Sakamoto Ryouma (Lancer)"
+    },
+    {
+      "servant_id": 505000,
+      "collection_no": 330,
+      "name_zh": "玛尔达〔圣诞〕",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8197,
+        "hp": 12605
+      },
+      "name_jp": "マルタ〔サンタ〕",
+      "name_en": "Martha (Santa)"
+    },
+    {
+      "servant_id": 404300,
+      "collection_no": 331,
+      "name_zh": "太公望",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11651,
+        "hp": 13543
+      },
+      "name_jp": "太公望",
+      "name_en": "Taigong Wang"
+    },
+    {
+      "servant_id": 404400,
+      "collection_no": 332,
+      "name_zh": "多布雷尼亚·尼基季奇",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9795,
+        "hp": 10692
+      },
+      "name_jp": "ドブルイニャ・ニキチッチ",
+      "name_en": "Dobrynya Nikitich"
+    },
+    {
+      "servant_id": 2500900,
+      "collection_no": 334,
+      "name_zh": "暗之高扬斯卡娅",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11220,
+        "hp": 14700
+      },
+      "name_jp": "闇のコヤンスカヤ",
+      "name_en": "Koyanskaya of Dark"
+    },
+    {
+      "servant_id": 2800200,
+      "collection_no": 335,
+      "name_zh": "赫费斯提翁",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9879,
+        "hp": 11168
+      },
+      "name_jp": "ヘファイスティオン",
+      "name_en": "Hephaistíon"
+    },
+    {
+      "servant_id": 1001100,
+      "collection_no": 336,
+      "name_zh": "马纳南·麦克·利尔〔巴泽特〕",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12835,
+        "hp": 12825
+      },
+      "name_jp": "マナナン・マク・リール〔バゼット〕",
+      "name_en": "Manannan mac Lir (Bazett)"
+    },
+    {
+      "servant_id": 105300,
+      "collection_no": 337,
+      "name_zh": "征氏姐妹",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11898,
+        "hp": 14248
+      },
+      "name_jp": "徴姉妹",
+      "name_en": "Hai Bà Trưng"
+    },
+    {
+      "servant_id": 1001200,
+      "collection_no": 338,
+      "name_zh": "太岁星君",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9271,
+        "hp": 12350
+      },
+      "name_jp": "太歳星君",
+      "name_en": "Taisui Xingjun"
+    },
+    {
+      "servant_id": 1001300,
+      "collection_no": 339,
+      "name_zh": "超级班扬",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11545,
+        "hp": 13537
+      },
+      "name_jp": "スーパーバニヤン",
+      "name_en": "Super Bunyan"
+    },
+    {
+      "servant_id": 504700,
+      "collection_no": 340,
+      "name_zh": "大黑天",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8629,
+        "hp": 11882
+      },
+      "name_jp": "大黒天",
+      "name_en": "Daikokuten"
+    },
+    {
+      "servant_id": 304900,
+      "collection_no": 341,
+      "name_zh": "玛丽·安宁",
+      "class": "Lancer",
+      "rarity": 1,
+      "base_stats": {
+        "level": 60,
+        "atk": 5574,
+        "hp": 7194
+      },
+      "name_jp": "メアリー・アニング",
+      "name_en": "Mary Anning"
+    },
+    {
+      "servant_id": 404700,
+      "collection_no": 342,
+      "name_zh": "君士坦丁十一世",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10923,
+        "hp": 13953
+      },
+      "name_jp": "コンスタンティノス11世",
+      "name_en": "Kōnstantînos XI"
+    },
+    {
+      "servant_id": 105200,
+      "collection_no": 343,
+      "name_zh": "查理曼",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12015,
+        "hp": 14248
+      },
+      "name_jp": "シャルルマーニュ",
+      "name_en": "Charlemagne"
+    },
+    {
+      "servant_id": 104300,
+      "collection_no": 344,
+      "name_zh": "罗兰",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9687,
+        "hp": 12293
+      },
+      "name_jp": "ローラン",
+      "name_en": "Roland"
+    },
+    {
+      "servant_id": 704200,
+      "collection_no": 345,
+      "name_zh": "克里姆希尔德",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10400,
+        "hp": 9922
+      },
+      "name_jp": "クリームヒルト",
+      "name_en": "Kriemhild"
+    },
+    {
+      "servant_id": 901300,
+      "collection_no": 346,
+      "name_zh": "詹姆斯·莫里亚蒂",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10450,
+        "hp": 14887
+      },
+      "name_jp": "ジェームズ・モリアーティ",
+      "name_en": "James Moriarty"
+    },
+    {
+      "servant_id": 305100,
+      "collection_no": 347,
+      "name_zh": "堂·吉诃德",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8643,
+        "hp": 12622
+      },
+      "name_jp": "ドン・キホーテ",
+      "name_en": "Don Quixote"
+    },
+    {
+      "servant_id": 505100,
+      "collection_no": 348,
+      "name_zh": "张角",
+      "class": "Caster",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 6744,
+        "hp": 9506
+      },
+      "name_jp": "張角",
+      "name_en": "Zhang Jue"
+    },
+    {
+      "servant_id": 404800,
+      "collection_no": 349,
+      "name_zh": "曲亭马琴",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10723,
+        "hp": 14256
+      },
+      "name_jp": "曲亭馬琴",
+      "name_en": "Kyokutei Bakin"
+    },
+    {
+      "servant_id": 204600,
+      "collection_no": 350,
+      "name_zh": "源为朝",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 13362
+      },
+      "name_jp": "源為朝",
+      "name_en": "Minamoto-no-Tametomo"
+    },
+    {
+      "servant_id": 2300500,
+      "collection_no": 351,
+      "name_zh": "Archetype：Earth",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11601,
+        "hp": 14175
+      },
+      "back": "backs/ArchetypeEarth.png",
+      "name_jp": "アーキタイプ：アース",
+      "name_en": "Archetype: EARTH"
+    },
+    {
+      "servant_id": 1001400,
+      "collection_no": 352,
+      "name_zh": "方巿",
+      "class": "Alterego",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7318,
+        "hp": 9310
+      },
+      "name_jp": "徐福",
+      "name_en": "Xu Fu"
+    },
+    {
+      "servant_id": 2800300,
+      "collection_no": 353,
+      "name_zh": "阿瓦隆女士",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11556,
+        "hp": 13822
+      },
+      "name_jp": "レディ・アヴァロン",
+      "name_en": "Lady Avalon"
+    },
+    {
+      "servant_id": 105400,
+      "collection_no": 354,
+      "name_zh": "加雷斯",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8119,
+        "hp": 13783
+      },
+      "name_jp": "ガレス",
+      "name_en": "Gareth (Saber)"
+    },
+    {
+      "servant_id": 704300,
+      "collection_no": 355,
+      "name_zh": "伊吹童子",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12961,
+        "hp": 12150
+      },
+      "name_jp": "伊吹童子",
+      "name_en": "Ibuki-Douji (Berserker)"
+    },
+    {
+      "servant_id": 1101400,
+      "collection_no": 356,
+      "name_zh": "宇津见绘里濑",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10239,
+        "hp": 9801
+      },
+      "name_jp": "宇津見エリセ",
+      "name_en": "Utsumi Erice (Avenger)"
+    },
+    {
+      "servant_id": 901400,
+      "collection_no": 357,
+      "name_zh": "斯卡哈·斯卡蒂",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10868,
+        "hp": 14850
+      },
+      "name_jp": "スカサハ＝スカディ",
+      "name_en": "Scáthach-Skadi (Ruler)"
+    },
+    {
+      "servant_id": 505200,
+      "collection_no": 358,
+      "name_zh": "周照",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9492,
+        "hp": 10914
+      },
+      "name_jp": "武則天",
+      "name_en": "Wu Zetian (Caster)"
+    },
+    {
+      "servant_id": 604500,
+      "collection_no": 359,
+      "name_zh": "斯露德",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9741,
+        "hp": 10580
+      },
+      "name_jp": "スルーズ",
+      "name_en": "Thrúd"
+    },
+    {
+      "servant_id": 604400,
+      "collection_no": 360,
+      "name_zh": "希露德",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9741,
+        "hp": 10580
+      },
+      "name_jp": "ヒルド",
+      "name_en": "Hildr"
+    },
+    {
+      "servant_id": 604300,
+      "collection_no": 361,
+      "name_zh": "奥特琳德",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9741,
+        "hp": 10580
+      },
+      "name_jp": "オルトリンデ",
+      "name_en": "Ortlinde"
+    },
+    {
+      "servant_id": 704400,
+      "collection_no": 362,
+      "name_zh": "千利休",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12463,
+        "hp": 12028
+      },
+      "name_jp": "千利休",
+      "name_en": "Sen-no-Rikyu"
+    },
+    {
+      "servant_id": 105500,
+      "collection_no": 363,
+      "name_zh": "山南敬助",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8726,
+        "hp": 12498
+      },
+      "name_jp": "山南敬助",
+      "name_en": "Yamanami Keisuke"
+    },
+    {
+      "servant_id": 901500,
+      "collection_no": 364,
+      "name_zh": "壹与",
+      "class": "Ruler",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8977,
+        "hp": 11756
+      },
+      "name_jp": "壱与",
+      "name_en": "Iyo"
+    },
+    {
+      "servant_id": 604600,
+      "collection_no": 365,
+      "name_zh": "吾绰",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11004,
+        "hp": 13402
+      },
+      "name_jp": "呼延灼",
+      "name_en": "Huyan Zhuo"
+    },
+    {
+      "servant_id": 404900,
+      "collection_no": 366,
+      "name_zh": "黄飞虎",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8817,
+        "hp": 12240
+      },
+      "name_jp": "黄飛虎",
+      "name_en": "Huang Feihu"
+    },
+    {
+      "servant_id": 2800400,
+      "collection_no": 367,
+      "name_zh": "九纹龙伊丽莎",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9639,
+        "hp": 11055
+      },
+      "name_jp": "九紋竜エリザ",
+      "name_en": "Elisa the Nine-Tattooed Dragon"
+    },
+    {
+      "servant_id": 305300,
+      "collection_no": 368,
+      "name_zh": "布里托玛特",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11858,
+        "hp": 14114
+      },
+      "name_jp": "ブリトマート",
+      "name_en": "Britomart"
+    },
+    {
+      "servant_id": 1001500,
+      "collection_no": 369,
+      "name_zh": "格里戈里·拉斯普京",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11107,
+        "hp": 14107
+      },
+      "name_jp": "グレゴリー・ラスプーチン",
+      "name_en": "Grigori Rasputin"
+    },
+    {
+      "servant_id": 1101500,
+      "collection_no": 370,
+      "name_zh": "尼托克丽丝〔Alter〕",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12612,
+        "hp": 12289
+      },
+      "name_jp": "ニトクリス〔オルタ〕",
+      "name_en": "Nitocris (Alter)"
+    },
+    {
+      "servant_id": 604700,
+      "collection_no": 371,
+      "name_zh": "特斯卡特利波卡",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10982,
+        "hp": 14535
+      },
+      "name_jp": "テスカトリポカ",
+      "name_en": "Tezcatlipoca"
+    },
+    {
+      "servant_id": 2800500,
+      "collection_no": 372,
+      "name_zh": "特拉洛克",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8721,
+        "hp": 12344
+      },
+      "name_jp": "トラロック",
+      "name_en": "Tlāloc"
+    },
+    {
+      "servant_id": 2501100,
+      "collection_no": 373,
+      "name_zh": "库库尔坎",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12584,
+        "hp": 13365
+      },
+      "name_jp": "ククルカン",
+      "name_en": "Kukulcan"
+    },
+    {
+      "servant_id": 901600,
+      "collection_no": 374,
+      "name_zh": "女教皇若安",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10126,
+        "hp": 15592
+      },
+      "name_jp": "女教皇ヨハンナ",
+      "name_en": "Pope Johanna"
+    },
+    {
+      "servant_id": 204700,
+      "collection_no": 375,
+      "name_zh": "高杉晋作",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12218,
+        "hp": 12965
+      },
+      "name_jp": "高杉晋作",
+      "name_en": "Takasugi Shinsaku"
+    },
+    {
+      "servant_id": 1001600,
+      "collection_no": 376,
+      "name_zh": "幼体／提亚马特",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11444,
+        "hp": 14107
+      },
+      "name_jp": "ラーヴァ／ティアマト",
+      "name_en": "Larva/Tiamat"
+    },
+    {
+      "servant_id": 3300100,
+      "collection_no": 377,
+      "name_zh": "所多玛之兽／德拉科",
+      "class": "Beast",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12712,
+        "hp": 13160
+      },
+      "name_jp": "ソドムズビースト／ドラコー",
+      "name_en": "Sodom's Beast/Draco"
+    },
+    {
+      "servant_id": 604800,
+      "collection_no": 378,
+      "name_zh": "洛库斯塔",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8890,
+        "hp": 10971
+      },
+      "name_jp": "ロクスタ",
+      "name_en": "Locusta"
+    },
+    {
+      "servant_id": 105700,
+      "collection_no": 379,
+      "name_zh": "瑟坦特",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9999,
+        "hp": 11248
+      },
+      "name_jp": "セタンタ",
+      "name_en": "Sétanta"
+    },
+    {
+      "servant_id": 604900,
+      "collection_no": 380,
+      "name_zh": "果心居士",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11674,
+        "hp": 12568
+      },
+      "name_jp": "果心居士",
+      "name_en": "Kashin Koji"
+    },
+    {
+      "servant_id": 305400,
+      "collection_no": 381,
+      "name_zh": "怖军",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12302,
+        "hp": 14045
+      },
+      "name_jp": "ビーマ",
+      "name_en": "Bhīma"
+    },
+    {
+      "servant_id": 704600,
+      "collection_no": 382,
+      "name_zh": "难敌",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9409,
+        "hp": 11250
+      },
+      "name_jp": "ドゥリーヨダナ",
+      "name_en": "Duryodhana"
+    },
+    {
+      "servant_id": 204800,
+      "collection_no": 383,
+      "name_zh": "杜尔伽",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12835,
+        "hp": 13230
+      },
+      "name_jp": "ドゥルガー",
+      "name_en": "Durgā"
+    },
+    {
+      "servant_id": 105600,
+      "collection_no": 384,
+      "name_zh": "美杜莎",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12015,
+        "hp": 14248
+      },
+      "name_jp": "メドゥーサ",
+      "name_en": "Medusa"
+    },
+    {
+      "servant_id": 505300,
+      "collection_no": 385,
+      "name_zh": "雨之魔女梣",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11828,
+        "hp": 13097
+      },
+      "name_jp": "雨の魔女トネリコ",
+      "name_en": "Aesc the Rain Witch"
+    },
+    {
+      "servant_id": 704700,
+      "collection_no": 386,
+      "name_zh": "阿尔托莉雅·卡斯特",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12134,
+        "hp": 12696
+      },
+      "name_jp": "アルトリア・キャスター",
+      "name_en": "Altria Caster"
+    },
+    {
+      "servant_id": 405000,
+      "collection_no": 387,
+      "name_zh": "铃鹿御前〔暑假〕",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9349,
+        "hp": 11172
+      },
+      "name_jp": "鈴鹿御前〔サマバケ〕",
+      "name_en": "Suzuka Gozen (Vacay)"
+    },
+    {
+      "servant_id": 1101600,
+      "collection_no": 388,
+      "name_zh": "克洛伊·冯·爱因兹贝伦",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9823,
+        "hp": 10659
+      },
+      "name_jp": "クロエ・フォン・アインツベルン",
+      "name_en": "Chloe von Einzbern"
+    },
+    {
+      "servant_id": 2501200,
+      "collection_no": 389,
+      "name_zh": "诺克娜蕾·雅兰杜",
+      "class": "Foreigner",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9225,
+        "hp": 12500
+      },
+      "name_jp": "ノクナレア・ヤラアーンドゥ",
+      "name_en": "Cnoc na Riabh Yaraändoo"
+    },
+    {
+      "servant_id": 901700,
+      "collection_no": 390,
+      "name_zh": "梅柳齐娜",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11495,
+        "hp": 13500
+      },
+      "name_jp": "メリュジーヌ",
+      "name_en": "Mélusine"
+    },
+    {
+      "servant_id": 204900,
+      "collection_no": 391,
+      "name_zh": "ＵＤＫ－巴格斯特",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8851,
+        "hp": 12862
+      },
+      "name_jp": "ＵＤＫ－バーゲスト",
+      "name_en": "UDK-Barghest"
+    },
+    {
+      "servant_id": 2800600,
+      "collection_no": 392,
+      "name_zh": "凯特·库·米可科尔",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9831,
+        "hp": 11506
+      },
+      "name_jp": "ケット・クー・ミコケル",
+      "name_en": "Cait Cú MikoCer"
+    },
+    {
+      "servant_id": 2501300,
+      "collection_no": 393,
+      "name_zh": "旺吉娜",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12523,
+        "hp": 13500
+      },
+      "name_jp": "ワンジナ",
+      "name_en": "Wandjina"
+    },
+    {
+      "servant_id": 205000,
+      "collection_no": 394,
+      "name_zh": "托勒密",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12016,
+        "hp": 13965
+      },
+      "name_jp": "プトレマイオス",
+      "name_en": "Ptolemaîos"
+    },
+    {
+      "servant_id": 205100,
+      "collection_no": 395,
+      "name_zh": "杉谷善住坊",
+      "class": "Archer",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7347,
+        "hp": 9682
+      },
+      "name_jp": "杉谷善住坊",
+      "name_en": "Sugitani Zenjubou"
+    },
+    {
+      "servant_id": 105800,
+      "collection_no": 396,
+      "name_zh": "忒修斯",
+      "class": "Saber",
+      "rarity": 3,
+      "base_stats": {
+        "level": 70,
+        "atk": 7105,
+        "hp": 10302
+      },
+      "name_jp": "テセウス",
+      "name_en": "Thēseus"
+    },
+    {
+      "servant_id": 405200,
+      "collection_no": 397,
+      "name_zh": "武田晴信",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11175,
+        "hp": 13748
+      },
+      "name_jp": "武田晴信",
+      "name_en": "Takeda Harunobu"
+    },
+    {
+      "servant_id": 704800,
+      "collection_no": 398,
+      "name_zh": "永仓新八",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10044,
+        "hp": 10125
+      },
+      "name_jp": "永倉新八",
+      "name_en": "Nagakura Shinpachi"
+    },
+    {
+      "servant_id": 205200,
+      "collection_no": 399,
+      "name_zh": "杂贺孙一",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8996,
+        "hp": 12005
+      },
+      "name_jp": "雑賀孫一",
+      "name_en": "Saika Magoichi"
+    },
+    {
+      "servant_id": 901800,
+      "collection_no": 400,
+      "name_zh": "上杉谦信",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11495,
+        "hp": 13365
+      },
+      "name_jp": "上杉謙信",
+      "name_en": "Uesugi Kenshin"
+    },
+    {
+      "servant_id": 405300,
+      "collection_no": 401,
+      "name_zh": "尼莫〔圣诞〕",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8730,
+        "hp": 11880
+      },
+      "name_jp": "ネモ〔サンタ〕",
+      "name_en": "Nemo (Santa)"
+    },
+    {
+      "servant_id": 105900,
+      "collection_no": 402,
+      "name_zh": "大和武尊",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12526,
+        "hp": 13498
+      },
+      "name_jp": "ヤマトタケル",
+      "name_en": "Yamato Takeru"
+    },
+    {
+      "servant_id": 1101800,
+      "collection_no": 403,
+      "name_zh": "源赖光／丑御前",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12430,
+        "hp": 12602
+      },
+      "name_jp": "源頼光／丑御前",
+      "name_en": "Minamoto-no-Raikou/Ushi Gozen"
+    },
+    {
+      "servant_id": 505400,
+      "collection_no": 404,
+      "name_zh": "由井正雪",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 7766,
+        "hp": 13070
+      },
+      "name_jp": "由井正雪",
+      "name_en": "Yui Shousetsu"
+    },
+    {
+      "servant_id": 106000,
+      "collection_no": 405,
+      "name_zh": "宫本伊织",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9999,
+        "hp": 11248
+      },
+      "name_jp": "宮本伊織",
+      "name_en": "Miyamoto Iori"
+    },
+    {
+      "servant_id": 405500,
+      "collection_no": 406,
+      "name_zh": "安德洛墨达",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10085,
+        "hp": 15120
+      },
+      "name_jp": "アンドロメダ",
+      "name_en": "Andromeda"
+    },
+    {
+      "servant_id": 1101300,
+      "collection_no": 407,
+      "name_zh": "玛丽·安托瓦内特〔Alter〕",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12705,
+        "hp": 12177
+      },
+      "name_jp": "マリー・アントワネット〔オルタ〕",
+      "name_en": "Marie Antoinette (Alter)"
+    },
+    {
+      "servant_id": 605000,
+      "collection_no": 408,
+      "name_zh": "耀星哈桑",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9049,
+        "hp": 11055
+      },
+      "name_jp": "耀星のハサン",
+      "name_en": "Hassan of the Shining Star"
+    },
+    {
+      "servant_id": 1101700,
+      "collection_no": 409,
+      "name_zh": "岩窟王　基督山",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12705,
+        "hp": 11880
+      },
+      "name_jp": "巌窟王　モンテ・クリスト",
+      "name_en": "Monte Cristo"
+    },
+    {
+      "servant_id": 2800700,
+      "collection_no": 410,
+      "name_zh": "亚历山德罗·迪·卡利奥斯特罗",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9687,
+        "hp": 11168
+      },
+      "name_jp": "アレッサンドロ・ディ・カリオストロ",
+      "name_en": "Alessandro di Cagliostro"
+    },
+    {
+      "servant_id": 2501400,
+      "collection_no": 413,
+      "name_zh": "苍崎青子",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11319,
+        "hp": 14250
+      },
+      "name_jp": "蒼崎青子",
+      "name_en": "Aozaki Aoko"
+    },
+    {
+      "servant_id": 704900,
+      "collection_no": 414,
+      "name_zh": "静希草十郎",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9954,
+        "hp": 10099
+      },
+      "name_jp": "静希草十郎",
+      "name_en": "Sizuki Soujyuro"
+    },
+    {
+      "servant_id": 505500,
+      "collection_no": 415,
+      "name_zh": "久远寺有珠",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10650,
+        "hp": 14773
+      },
+      "name_jp": "久遠寺有珠",
+      "name_en": "Kuonji Alice"
+    },
+    {
+      "servant_id": 1001700,
+      "collection_no": 416,
+      "name_zh": "响＆千键",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12252,
+        "hp": 13537
+      },
+      "name_jp": "ひびき＆千鍵",
+      "name_en": "Hibiki & Chikagi"
+    },
+    {
+      "servant_id": 3300200,
+      "collection_no": 417,
+      "name_zh": "埃列什基伽勒",
+      "class": "Beast",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11427,
+        "hp": 14530
+      },
+      "back": "backs/埃列什基伽勒(Beast).png",
+      "name_jp": "エレシュキガル",
+      "name_en": "Ereshkigal"
+    },
+    {
+      "servant_id": 2300900,
+      "collection_no": 418,
+      "name_zh": "谜之代行者C.I.E.L",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11658,
+        "hp": 14742
+      },
+      "name_jp": "謎の代行者C.I.E.L",
+      "name_en": "Mysterious Executor C.I.E.L"
+    },
+    {
+      "servant_id": 305500,
+      "collection_no": 419,
+      "name_zh": "多布雷尼亚·尼基季奇",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9726,
+        "hp": 11360
+      },
+      "name_jp": "ドブルイニャ・ニキチッチ",
+      "name_en": "Dobrynya Nikitich (Lancer)"
+    },
+    {
+      "servant_id": 1101900,
+      "collection_no": 420,
+      "name_zh": "方巿",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9686,
+        "hp": 11000
+      },
+      "name_jp": "徐福",
+      "name_en": "Xu Fu (Avenger)"
+    },
+    {
+      "servant_id": 2300600,
+      "collection_no": 421,
+      "name_zh": "ＢＢ迪拜",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10753,
+        "hp": 15592
+      },
+      "name_jp": "ＢＢドバイ",
+      "name_en": "BB Dubai"
+    },
+    {
+      "servant_id": 2301000,
+      "collection_no": 422,
+      "name_zh": "特诺奇蒂特兰",
+      "class": "MoonCancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8971,
+        "hp": 12718
+      },
+      "name_jp": "テノチティトラン",
+      "name_en": "Tenochtitlan (Moon Cancer)"
+    },
+    {
+      "servant_id": 2501600,
+      "collection_no": 423,
+      "name_zh": "谜之女主角XX〔Alter〕",
+      "class": "Foreigner",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9603,
+        "hp": 12171
+      },
+      "name_jp": "謎のヒロインXX〔オルタ〕",
+      "name_en": "Mysterious Heroine XX (Alter)"
+    },
+    {
+      "servant_id": 2300700,
+      "collection_no": 424,
+      "name_zh": "岸波白野",
+      "class": "MoonCancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8502,
+        "hp": 12993
+      },
+      "name_jp": "岸波白野",
+      "name_en": "Kishinami Hakuno"
+    },
+    {
+      "servant_id": 2300800,
+      "collection_no": 425,
+      "name_zh": "岸波白野",
+      "class": "MoonCancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8502,
+        "hp": 12993
+      },
+      "name_jp": "岸波白野",
+      "name_en": "Kishinami Hakuno"
+    },
+    {
+      "servant_id": 1001800,
+      "collection_no": 426,
+      "name_zh": "Kazuradrop",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11220,
+        "hp": 13822
+      },
+      "name_jp": "カズラドロップ",
+      "name_en": "Kazuradrop"
+    },
+    {
+      "servant_id": 205300,
+      "collection_no": 427,
+      "name_zh": "图坦卡蒙",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11276,
+        "hp": 14295
+      },
+      "name_jp": "ツタンカーメン",
+      "name_en": "Tutankhamun"
+    },
+    {
+      "servant_id": 305600,
+      "collection_no": 428,
+      "name_zh": "梵高〔矿工〕",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9261,
+        "hp": 12173
+      },
+      "name_jp": "ヴァン・ゴッホ〔マイナー〕",
+      "name_en": "Van Gogh (Miner)"
+    },
+    {
+      "servant_id": 705000,
+      "collection_no": 429,
+      "name_zh": "娄希",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12836,
+        "hp": 12028
+      },
+      "name_jp": "ロウヒ",
+      "name_en": "Louhi"
+    },
+    {
+      "servant_id": 2800800,
+      "collection_no": 430,
+      "name_zh": "阿比盖尔·威廉姆斯〔圣诞〕",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9088,
+        "hp": 11756
+      },
+      "name_jp": "アビゲイル・ウィリアムズ〔サンタ〕",
+      "name_en": "Abigail Williams (Santa)"
+    },
+    {
+      "servant_id": 2800900,
+      "collection_no": 431,
+      "name_zh": "Phantasmoon",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 12825
+      },
+      "name_jp": "ファンタズムーン"
+    },
+    {
+      "servant_id": 106100,
+      "collection_no": 432,
+      "name_zh": "理查一世",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12465,
+        "hp": 13635
+      },
+      "name_jp": "リチャードⅠ世",
+      "name_en": "Richard I"
+    },
+    {
+      "servant_id": 305700,
+      "collection_no": 433,
+      "name_zh": "比肖内",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10995,
+        "hp": 15300
+      },
+      "name_jp": "ビショーネ"
+    },
+    {
+      "servant_id": 106200,
+      "collection_no": 434,
+      "name_zh": "黑姬",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9735,
+        "hp": 11873
+      },
+      "name_jp": "黒姫"
+    },
+    {
+      "servant_id": 505800,
+      "collection_no": 435,
+      "name_zh": "小野小町",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11430,
+        "hp": 13097
+      },
+      "name_jp": "小野小町"
+    },
+    {
+      "servant_id": 2801000,
+      "collection_no": 437,
+      "name_zh": "但丁·阿利吉耶里",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11332,
+        "hp": 14321
+      },
+      "name_jp": "ダンテ・アリギエーリ"
+    },
+    {
+      "servant_id": 901900,
+      "collection_no": 438,
+      "name_zh": "梅塔特隆·贞德",
+      "class": "Ruler",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11954,
+        "hp": 13770
+      },
+      "name_jp": "メタトロン・ジャンヌ"
+    },
+    {
+      "servant_id": 305800,
+      "collection_no": 439,
+      "name_zh": "阿育王",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9653,
+        "hp": 11761
+      },
+      "name_jp": "アショカ王"
+    },
+    {
+      "servant_id": 705100,
+      "collection_no": 440,
+      "name_zh": "莉莉丝",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12774,
+        "hp": 12210
+      },
+      "name_jp": "リリス"
+    },
+    {
+      "servant_id": 2801100,
+      "collection_no": 441,
+      "name_zh": "堤丰·厄斐墨洛斯",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12835,
+        "hp": 13081
+      },
+      "name_jp": "テュフォン・エフェメロス"
+    },
+    {
+      "servant_id": 305900,
+      "collection_no": 442,
+      "name_zh": "因陀罗",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12302,
+        "hp": 13770
+      },
+      "name_jp": "インドラ"
+    },
+    {
+      "servant_id": 4000100,
+      "collection_no": 444,
+      "name_zh": "U-奥尔加玛丽",
+      "class": "Beast",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10815,
+        "hp": 15450
+      },
+      "name_jp": "Ｕ－オルガマリー"
+    },
+    {
+      "servant_id": 106300,
+      "collection_no": 445,
+      "name_zh": "Passionlip",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11782,
+        "hp": 14392
+      },
+      "name_jp": "パッションリップ"
+    },
+    {
+      "servant_id": 405800,
+      "collection_no": 446,
+      "name_zh": "克里姆希尔德",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9166,
+        "hp": 11400
+      },
+      "name_jp": "クリームヒルト"
+    },
+    {
+      "servant_id": 705200,
+      "collection_no": 447,
+      "name_zh": "吾绰",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10197,
+        "hp": 10023
+      },
+      "name_jp": "呼延灼"
+    },
+    {
+      "servant_id": 2301100,
+      "collection_no": 448,
+      "name_zh": "玉兔",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10391,
+        "hp": 15435
+      },
+      "name_jp": "玉兎"
+    },
+    {
+      "servant_id": 306000,
+      "collection_no": 449,
+      "name_zh": "美游·艾德费尔特",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9944,
+        "hp": 11245
+      },
+      "name_jp": "美遊・エーデルフェルト"
+    },
+    {
+      "servant_id": 205400,
+      "collection_no": 450,
+      "name_zh": "幼体／提亚马特",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12016,
+        "hp": 13825
+      },
+      "name_jp": "ラーヴァ／ティアマト"
+    },
+    {
+      "servant_id": 1001900,
+      "collection_no": 451,
+      "name_zh": "热内斯·克莱恩",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9896,
+        "hp": 10473
+      },
+      "name_jp": "ジュネス・クレーン"
+    },
+    {
+      "servant_id": 405700,
+      "collection_no": 452,
+      "name_zh": "尼莫／诺亚",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11619,
+        "hp": 12830
+      },
+      "name_jp": "ネモ／ノア"
+    },
+    {
+      "servant_id": 605100,
+      "collection_no": 453,
+      "name_zh": "河上彦斋",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11586,
+        "hp": 12696
+      },
+      "name_jp": "河上彦斎"
+    },
+    {
+      "servant_id": 1102100,
+      "collection_no": 454,
+      "name_zh": "藤堂平助",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9284,
+        "hp": 10862
+      },
+      "name_jp": "藤堂平助"
+    },
+    {
+      "servant_id": 306100,
+      "collection_no": 455,
+      "name_zh": "原田左之助",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8295,
+        "hp": 13387
+      },
+      "name_jp": "原田左之助"
+    },
+    {
+      "servant_id": 106400,
+      "collection_no": 456,
+      "name_zh": "近藤勇",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11782,
+        "hp": 14680
+      },
+      "name_jp": "近藤勇"
+    },
+    {
+      "servant_id": 306200,
+      "collection_no": 457,
+      "name_zh": "伊丽莎白·巴托里",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12154,
+        "hp": 14114
+      },
+      "name_jp": "エリザベート・バートリー"
+    },
+    {
+      "servant_id": 1102200,
+      "collection_no": 458,
+      "name_zh": "终结的伊丽莎白",
+      "class": "Avenger",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9828,
+        "hp": 11000
+      },
+      "name_jp": "終わりのエリザベート"
+    },
+    {
+      "servant_id": 2801200,
+      "collection_no": 459,
+      "name_zh": "所罗门",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11444,
+        "hp": 14250
+      },
+      "name_jp": "ソロモン"
+    },
+    {
+      "servant_id": 106500,
+      "collection_no": 461,
+      "name_zh": "罗格雷斯之主",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12709,
+        "hp": 13635
+      },
+      "provisional_name": true,
+      "name_jp": "ロード・ログレス"
+    },
+    {
+      "servant_id": 505900,
+      "collection_no": 462,
+      "name_zh": "花开爷爷",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11128,
+        "hp": 13825
+      },
+      "provisional_name": true,
+      "name_jp": "花咲翁"
+    },
+    {
+      "servant_id": 605200,
+      "collection_no": 463,
+      "name_zh": "蛇妻",
+      "class": "Assassin",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8372,
+        "hp": 12344
+      },
+      "provisional_name": true,
+      "name_jp": "蛇女房"
+    },
+    {
+      "servant_id": 1002000,
+      "collection_no": 464,
+      "name_zh": "芙洛拉",
+      "class": "Alterego",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9363,
+        "hp": 11875
+      },
+      "provisional_name": true,
+      "name_jp": "フローラ"
+    },
+    {
+      "servant_id": 306400,
+      "collection_no": 465,
+      "name_zh": "德墨忒尔",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12332,
+        "hp": 14045
+      },
+      "provisional_name": true,
+      "name_jp": "デメテル"
+    },
+    {
+      "servant_id": 106600,
+      "collection_no": 466,
+      "name_zh": "雅克·德·莫莱",
+      "class": "Saber",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11782,
+        "hp": 14248
+      },
+      "provisional_name": true,
+      "name_jp": "ジャック・ド・モレー"
+    },
+    {
+      "servant_id": 505600,
+      "collection_no": 467,
+      "name_zh": "弗朗索瓦·普勒拉蒂",
+      "class": "Caster",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11601,
+        "hp": 12965
+      },
+      "provisional_name": true,
+      "name_jp": "フランソワ・プレラーティ"
+    },
+    {
+      "servant_id": 405600,
+      "collection_no": 468,
+      "name_zh": "希波吕忒",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8773,
+        "hp": 12000
+      },
+      "provisional_name": true,
+      "name_jp": "ヒッポリュテ"
+    },
+    {
+      "servant_id": 1102000,
+      "collection_no": 469,
+      "name_zh": "失地王约翰",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10654,
+        "hp": 14810
+      },
+      "provisional_name": true,
+      "name_jp": "ジョン・ラックランド"
+    },
+    {
+      "servant_id": 205500,
+      "collection_no": 470,
+      "name_zh": "乌尔德",
+      "class": "Archer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11668,
+        "hp": 14406
+      },
+      "provisional_name": true,
+      "name_jp": "ウルズ"
+    },
+    {
+      "servant_id": 1002200,
+      "collection_no": 471,
+      "name_zh": "阿斯卡拉福斯",
+      "class": "Alterego",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12134,
+        "hp": 13402
+      },
+      "provisional_name": true,
+      "name_jp": "アスカラポス"
+    },
+    {
+      "servant_id": 106700,
+      "collection_no": 472,
+      "name_zh": "格蕾·幼年",
+      "class": "Saber",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9949,
+        "hp": 11135
+      },
+      "provisional_name": true,
+      "name_jp": "グレイ・リリィ"
+    },
+    {
+      "servant_id": 306300,
+      "collection_no": 473,
+      "name_zh": "格蕾·幼年",
+      "class": "Lancer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8731,
+        "hp": 12495
+      },
+      "provisional_name": true,
+      "name_jp": "グレイ・リリィ"
+    },
+    {
+      "servant_id": 605300,
+      "collection_no": 474,
+      "name_zh": "哈桑·萨巴赫",
+      "class": "Assassin",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11848,
+        "hp": 12760
+      },
+      "provisional_name": true,
+      "name_jp": "ハサン・サッバーハ"
+    },
+    {
+      "servant_id": 705300,
+      "collection_no": 475,
+      "name_zh": "红阎魔",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11955,
+        "hp": 12825
+      },
+      "provisional_name": true,
+      "name_jp": "紅閻魔"
+    },
+    {
+      "servant_id": 2301200,
+      "collection_no": 476,
+      "name_zh": "帝王花",
+      "class": "MoonCancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11128,
+        "hp": 15336
+      },
+      "provisional_name": true,
+      "name_jp": "キングプロテア"
+    },
+    {
+      "servant_id": 506000,
+      "collection_no": 477,
+      "name_zh": "比肖内",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9105,
+        "hp": 11637
+      },
+      "provisional_name": true,
+      "name_jp": "ビショーネ"
+    },
+    {
+      "servant_id": 405900,
+      "collection_no": 478,
+      "name_zh": "莉莉丝",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11971,
+        "hp": 12960
+      },
+      "provisional_name": true,
+      "name_jp": "リリス"
+    },
+    {
+      "servant_id": 1102300,
+      "collection_no": 479,
+      "name_zh": "帝王花〔Alter〕",
+      "class": "Avenger",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12959,
+        "hp": 12355
+      },
+      "provisional_name": true,
+      "name_jp": "キングプロテア・オルタ"
+    },
+    {
+      "servant_id": 205600,
+      "collection_no": 480,
+      "name_zh": "小野小町",
+      "class": "Archer",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10148,
+        "hp": 10914
+      },
+      "provisional_name": true,
+      "name_jp": "小野小町"
+    },
+    {
+      "servant_id": 2801300,
+      "collection_no": 481,
+      "name_zh": "哈贝特洛特",
+      "class": "Pretender",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9065,
+        "hp": 11815
+      },
+      "provisional_name": true,
+      "name_jp": "ハベトロット"
+    },
+    {
+      "servant_id": 705400,
+      "collection_no": 482,
+      "name_zh": "代达罗斯",
+      "class": "Berserker",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12213,
+        "hp": 12393
+      },
+      "provisional_name": true,
+      "name_jp": "ダイダロス"
+    },
+    {
+      "servant_id": 406000,
+      "collection_no": 483,
+      "name_zh": "玉藻亚里亚",
+      "class": "Rider",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 10883,
+        "hp": 14400
+      },
+      "provisional_name": true,
+      "name_jp": "タマモアリア"
+    },
+    {
+      "servant_id": 2801400,
+      "collection_no": 484,
+      "name_zh": "卑弥呼与壹与",
+      "class": "Pretender",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12016,
+        "hp": 13537
+      },
+      "provisional_name": true,
+      "name_jp": "卑弥呼＆壱与"
+    },
+    {
+      "servant_id": 406100,
+      "collection_no": 485,
+      "name_zh": "杂贺孙一",
+      "class": "Rider",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 9074,
+        "hp": 11286
+      },
+      "provisional_name": true,
+      "name_jp": "雑賀孫一"
+    },
+    {
+      "servant_id": 705500,
+      "collection_no": 486,
+      "name_zh": "松永久秀",
+      "class": "Berserker",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 10197,
+        "hp": 9922
+      },
+      "provisional_name": true,
+      "name_jp": "松永久秀"
+    },
+    {
+      "servant_id": 2501700,
+      "collection_no": 487,
+      "name_zh": "炸弹利休",
+      "class": "Foreigner",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 12281,
+        "hp": 13567
+      },
+      "provisional_name": true,
+      "name_jp": "ダイナマイト利休"
+    },
+    {
+      "servant_id": 306500,
+      "collection_no": 488,
+      "name_zh": "贞德〔Alter·圣诞〕",
+      "class": "Lancer",
+      "rarity": 5,
+      "base_stats": {
+        "level": 90,
+        "atk": 11545,
+        "hp": 14825
+      },
+      "provisional_name": true,
+      "name_jp": "ジャンヌ・ダルク・オルタ・サンタ"
+    },
+    {
+      "servant_id": 506100,
+      "collection_no": 489,
+      "name_zh": "天草四郎〔圣诞〕",
+      "class": "Caster",
+      "rarity": 4,
+      "base_stats": {
+        "level": 80,
+        "atk": 8544,
+        "hp": 12127
+      },
+      "provisional_name": true,
+      "name_jp": "天草四郎〔サンタ〕"
+    }
+  ]
+}

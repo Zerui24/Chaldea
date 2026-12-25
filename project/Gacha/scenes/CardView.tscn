@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Gacha/scripts/card_view.gd" id="1_361cb"]
+
+[node name="CardView" type="Node2D" unique_id=902849369]
+script = ExtResource("1_361cb")

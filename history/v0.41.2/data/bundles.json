@@ -1,0 +1,42 @@
+{
+  "actions": {
+    "entries": 124,
+    "sha256": "29082771373805497911b72ed07121a2c946efb52b5269cbe429753f548e000f",
+    "size": 103342495
+  },
+  "actors": {
+    "entries": 44,
+    "sha256": "6195118b932eb185db51112cf04ecfc5bb0bec2fc9c6c3d18b400b321bcff03e",
+    "size": 6797670
+  },
+  "art": {
+    "entries": 85,
+    "sha256": "35efba35759da5cc9d185f80c4930fb621e9e1723696c1a3b4d693aa406d7334",
+    "size": 6174545
+  },
+  "essences": {
+    "entries": 88,
+    "sha256": "a3ea8e345122ea89f1169e9b2d4b1e327b367949540a3229c5d59ace5f6c7502",
+    "size": 31077016
+  },
+  "fx": {
+    "entries": 30,
+    "sha256": "e12e27b66311de9d7ad88c063358c6082e469949857db774b0315d718e661657",
+    "size": 348478
+  },
+  "maps": {
+    "entries": 11,
+    "sha256": "879b40930e646dfa99ba8db298211b8da01b03e4d6c148010311c45d39f07997",
+    "size": 29965645
+  },
+  "music": {
+    "entries": 6,
+    "sha256": "78320a2d4a5349c9b8b1d736662c430e924eb9866d36bf8421a043c93f9e15b3",
+    "size": 150488845
+  },
+  "part1": {
+    "entries": 53,
+    "sha256": "0d27348ffd59b115a48948f59d50fefd37abe19b840f882db49251c935a76b01",
+    "size": 630937
+  }
+}

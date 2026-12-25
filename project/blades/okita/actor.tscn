@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://blades/okita/frames.tres" id="1_jovcm"]
+
+[node name="okita" type="AnimatedSprite2D" unique_id=585911110]
+texture_filter = 1
+sprite_frames = ExtResource("1_jovcm")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-89, -114)

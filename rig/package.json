@@ -1,0 +1,12 @@
+{
+  "name": "chaldea-staff-rig",
+  "version": "0.42.0",
+  "private": true,
+  "scripts": {
+    "build": "node bake.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.5"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "loopIn": 15.5660625,
+  "loopOut": 166.46839583333335,
+  "pauseGain": 0.3,
+  "battle": {
+    "loopIn": 15.5660625,
+    "loopOut": 166.46839583333335,
+    "blend": 0.0
+  },
+  "battle2": {
+    "loopIn": 19.71,
+    "loopOut": 190.1,
+    "blend": 0.16
+  },
+  "battle3": {
+    "loopIn": 13.44,
+    "loopOut": 166.89,
+    "blend": 0.17
+  },
+  "workshop": {
+    "loopIn": 23.94,
+    "loopOut": 147.584,
+    "blend": 0.21
+  }
+}

@@ -1,0 +1,36 @@
+﻿人理修复    /    从者强化素材
+
+把有权使用的透明底图标放在本目录，按下列任意一列命名。重新打开游戏即可生效。
+图片支持 PNG 或 WebP，建议正方形，例如 128 × 128。每张上限 4 MiB。
+同时存在时优先使用中文名，其次为英文代号。同一名字优先读取 PNG。
+战场、拾取提示、敌人图鉴、战报、仓库和强化页共用同一张图。缺图沿用内置绘图。
+图标使用透明背景。游戏自动绘制铜、银、金三档边框与深色底，边框下方分别有一至三颗菱形。替换图只需透明原画。
+替换图片不会增加库存或改变掉落率。
+
+bone.png              凶骨.png
+proof.png             英雄之证.png
+fang.png              龙之牙.png
+dust.png              虚影之尘.png
+chain.png             愚者之锁.png
+stinger.png           万死的毒针.png
+seed.png              世界树之种.png
+lantern.png           鬼魂提灯.png
+crystal.png           八连双晶.png
+serpent.png           蛇之宝玉.png
+feather.png           凤凰羽毛.png
+gear.png              无间齿轮.png
+page.png              禁断书页.png
+vial.png              人工生命体幼体.png
+shoe.png              陨蹄铁.png
+medal.png             大骑士勋章.png
+claw.png              混沌之爪.png
+heart.png             蛮神心脏.png
+scale.png             龙之逆鳞.png
+root.png              精灵根.png
+horn.png              战马的幼角.png
+tear.png              血之泪石.png
+grease.png            黑兽脂.png
+scarab.png            智慧之圣甲虫像.png
+gall.png              咒兽胆石.png
+lamp.png              封魔之灯.png
+hair.png              起源的胎毛.png

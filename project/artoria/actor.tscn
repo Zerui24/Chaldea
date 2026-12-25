@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://artoria/frames.tres" id="1_lc0on"]
+
+[node name="Artoria" type="AnimatedSprite2D" unique_id=861727118]
+texture_filter = 1
+sprite_frames = ExtResource("1_lc0on")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-110, -178)

@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://blades/emiya/frames.tres" id="1_uk4by"]
+
+[node name="emiya" type="AnimatedSprite2D" unique_id=1415081152]
+texture_filter = 1
+sprite_frames = ExtResource("1_uk4by")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-133, -169)

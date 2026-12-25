@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>人理修复 · v0.42.0 离线更新包生成工具</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#283665,#0f172c 53%,#120f1c 92%);color:#f5eadf;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;min-height:100vh;display:grid;place-items:center}main{padding:34px 42px;max-width:720px;width:calc(100% - 32px);border:1px solid #947657;border-radius:18px;box-shadow:0 18px 90px #050b1a88,inset 0 0 0 6px #0e142488;background:#12192bea}h1,h2,p{margin:0}h1{font:700 clamp(25px,4.7vw,36px)/1.4 Georgia,"Songti SC","SimSun",serif;color:#ffefcc;margin-top:9px}header{color:#d7b27c;letter-spacing:3px;font-size:12px}h2{font-size:16px;margin:14px 0 6px}section{margin:22px 0 17px;border:1px dashed #b29668;border-radius:12px;padding:24px 20px;text-align:center;background:#16213b}section.drag{border-color:#ffebb0;background:#263559}b{color:#ffe2a3}small,p,li{color:#c1cde5;font-size:14px}ol{padding-left:23px;margin:4px 0}li{padding:3px 0}button,a{display:inline-block;text-decoration:none;font:600 16px/1.4 system-ui,"Microsoft YaHei",sans-serif;cursor:pointer;background:linear-gradient(105deg,#ffe2ac,#e9b76d);border-radius:7px;color:#342134;border:1px solid #ffdda5;padding:11px 25px;margin:14px 4px 0}button:disabled{opacity:.6;cursor:wait}a[hidden]{display:none}#status{color:#ffdda5;margin:11px 0 0;min-height:22px;font-size:14px}#status.error{color:#ffaaa6}footer{border-top:1px solid #3b4361;margin-top:17px;padding-top:15px}code{color:#ffe4af;overflow-wrap:anywhere}@media(max-width:590px){main{padding:26px 20px}section{padding:20px 9px}body{padding:15px 0}}
+</style>
+<main>
+<header>CHALDEA　/　WINDOWS　✧　离线工具</header>
+<h1>人理修复 · 生成更新包</h1>
+<p>v0.41.2　→　v0.42.0　　长棍横扫 · 专武独立 · 迦勒底图鉴</p>
+<section id="zone">
+<strong>选择旧版游戏目录里的 <b>Chaldea.pck</b></strong>
+<p>也可将文件拖到这里。原游戏文件和存档不会被修改。</p>
+<input type="file" id="file" accept=".pck" hidden>
+<button type="button" id="pick">选择旧版 Chaldea.pck</button>
+<a id="save" download="Chaldea-v0.42.0-Update.zip" hidden>保存更新包 ZIP</a>
+<div id="status" role="status" aria-live="polite">请使用新版 Edge 或 Chrome 打开本地文件。</div>
+</section>
+<h2>合并更新</h2>
+<ol>
+<li>关闭游戏，复制一份完整的 <code>Chaldea</code> 文件夹，保留原版。</li>
+<li>把生成的 ZIP 解压到副本的上一级目录，合并 <code>Chaldea</code> 并替换同名文件。</li>
+<li>运行副本里的 <code>Chaldea.exe</code>，确认主菜单右下角显示 <b>v0.42.0</b>。</li>
+</ol>
+<footer><small>全部处理在本机完成，无需联网。更新包只适用于原版 v0.41.2 Windows x64。普通增量包和本工具生成的安装内容相同，任选一种即可。</small></footer>
+</main>
+<script>
+"use strict";
+const $=k=>document.getElementById(k), file=$('file'), pick=$('pick'), save=$('save'), zone=$('zone');
+const meta=__META__;
+const message=(t,err=false)=>{$('status').textContent=t;$('status').className=err?'error':''};
+let url='',busy=false;
+async function digest(b){
+ const result=await crypto.subtle.digest('SHA-256',b);
+ return Array.from(new Uint8Array(result),v=>v.toString(16).padStart(2,'0')).join('');
+}
+async function create(f){
+ if(!f || busy)return;
+ busy=true;pick.disabled=true;save.hidden=true;
+ if(url)URL.revokeObjectURL(url);
+ try{
+  if(!window.crypto?.subtle || !window.DecompressionStream)throw new Error('请改用新版 Edge 或 Chrome 打开下载后的 HTML。');
+  if(f.size!==meta.baseSize)throw new Error('文件大小不符。请选择原版 v0.41.2 的 Chaldea.pck。');
+  message('正在核对旧版文件…');
+  const old=new Uint8Array(await f.arrayBuffer());
+  if(await digest(old)!==meta.baseHash)throw new Error('旧版文件校验未通过。请使用未修改的 v0.41.2 原包。');
+  message('旧版本已确认，正在合并和校验…');
+  const raw=atob($('delta').textContent.trim());
+  const bytes=new Uint8Array(raw.length);
+  for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const changes=new Uint8Array(await new Response(stream).arrayBuffer());
+  const out=new Uint8Array(meta.size);
+  let at=0,extra=0;
+  for(const [pos,len] of meta.ops){
+   if(pos<0){out.set(changes.subarray(extra,extra+len),at);extra+=len}
+   else out.set(old.subarray(pos,pos+len),at);
+   at+=len
+  }
+  if(at!==out.length || extra!==changes.length || await digest(out)!==meta.hash)throw new Error('生成文件校验失败，请重新下载本工具或使用普通增量包。');
+  url=URL.createObjectURL(new Blob([out],{type:'application/zip'}));
+  save.href=url;save.hidden=false;message('校验通过。请保存更新包，再按下方步骤合并。');
+ }catch(e){message(e.message||'读取失败，请重新选择旧版文件。',true)}
+ finally{busy=false;pick.disabled=false;file.value=''}
+}
+pick.onclick=()=>file.click();
+file.onchange=()=>create(file.files[0]);
+for(const ev of ['dragover','dragleave','drop'])zone.addEventListener(ev,e=>{
+ e.preventDefault();zone.classList.toggle('drag',ev==='dragover');if(ev==='drop')create(e.dataTransfer.files[0])
+});
+</script>
+<script id="delta" type="application/octet-stream">__PATCH__</script>
+</html>

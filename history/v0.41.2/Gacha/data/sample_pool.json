@@ -1,0 +1,18 @@
+{
+  "id": "test_0290",
+  "name": "巴御前单卡演示池",
+  "test_only": true,
+  "charge_currency": false,
+  "persist_to_main_save": false,
+  "draw_counts": [
+    1,
+    10
+  ],
+  "draw_with_replacement": true,
+  "entries": [
+    {
+      "card_id": "0290_04",
+      "weight": 1
+    }
+  ]
+}

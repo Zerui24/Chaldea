@@ -1,0 +1,532 @@
+[
+  {
+    "id": "saber",
+    "name": "阿尔托莉雅",
+    "hp": 120,
+    "attack": 22,
+    "speed": 185,
+    "delay": 0.72,
+    "charge": 3,
+    "contact": 0.6046511627906976,
+    "blast": {
+      "power": 40,
+      "radius": 90,
+      "times": [
+        0.75
+      ]
+    },
+    "title": "阿尔托莉雅·潘德拉贡",
+    "role": "SABER",
+    "weapon": "arm_great",
+    "covers": [],
+    "weaponName": "双手剑",
+    "np": "誓约胜利之剑",
+    "subtitle": "E X C A L I B U R",
+    "passive": "龙之炉心",
+    "perk": "全伤害",
+    "rate": 5,
+    "accent": "#85dcff",
+    "demo": "过顶下劈",
+    "about": "双手高举圣剑，过顶重斩。升级提升威力、攻击距离与弧度。",
+    "special": "大范围直线光束造成 40 倍伤害。所有宝具共用首领单次伤害上限。",
+    "order": [
+      0
+    ],
+    "moves": [
+      {
+        "m": "slash",
+        "base": "great",
+        "weights": [
+          1.0
+        ],
+        "hits": [
+          0.6046511627906976
+        ]
+      }
+    ],
+    "np_time": 1.35
+  },
+  {
+    "id": "okita",
+    "blast": {
+      "power": 48,
+      "radius": 58,
+      "times": [
+        0.42,
+        0.66,
+        0.9
+      ]
+    },
+    "name": "冲田总司",
+    "title": "冲田总司",
+    "role": "SABER",
+    "weapon": "arm_blade",
+    "covers": [
+      "katana"
+    ],
+    "weaponName": "单手剑·太刀",
+    "hp": 100,
+    "attack": 23,
+    "speed": 215,
+    "delay": 0.8,
+    "contact": 0.2,
+    "charge": 3.4,
+    "np": "无明三段突",
+    "subtitle": "M U M Y O U   S A N D A N Z U K I",
+    "passive": "心眼（伪）",
+    "perk": "暴击率",
+    "rate": 5,
+    "accent": "#78f5ed",
+    "demo": "挥刀横斩",
+    "about": "快速近斩并放出刀光，同一轮分配七成近战、三成飞刃。",
+    "special": "瞬间突至青色落点，最远 300。三道剑光闪过，收招时一次结算沿途 48 倍伤害。",
+    "order": [
+      0
+    ],
+    "moves": [
+      {
+        "m": "slash",
+        "base": "blade",
+        "weights": [
+          1.0
+        ],
+        "wave": 0.3,
+        "hits": [
+          0.2
+        ]
+      }
+    ],
+    "np_time": 1.35
+  },
+  {
+    "id": "emiya",
+    "blast": {
+      "power": 30,
+      "radius": 300,
+      "offset": 145,
+      "times": [
+        0.4166666666666667,
+        0.6666666666666666,
+        0.9
+      ]
+    },
+    "name": "卫宫",
+    "title": "卫宫 · EMIYA",
+    "role": "ARCHER",
+    "weapon": "arm_emiya",
+    "covers": [
+      "twins"
+    ],
+    "weaponName": "单手剑·双持",
+    "hp": 110,
+    "attack": 21,
+    "speed": 185,
+    "delay": 0.8,
+    "contact": 0.2916666666666667,
+    "charge": 3,
+    "np": "无限剑制",
+    "subtitle": "U N L I M I T E D   B L A D E   W O R K S",
+    "passive": "投影魔术",
+    "perk": "礼装伤害",
+    "rate": 6,
+    "accent": "#ff977e",
+    "demo": "交错斩与双投",
+    "about": "两轮交错斩后双投。双刀飞出再回收，去程、回程各占一半伤害。",
+    "special": "在前方展开剑阵，剑雨三轮共 30 倍伤害。对首领按 95% 结算，单次最多破一条血。",
+    "order": [
+      0,
+      0,
+      1
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "blade",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "hits": [
+          0.2916666666666667,
+          0.5
+        ]
+      },
+      {
+        "m": "throw",
+        "base": "bow",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "pair": true,
+        "reach": 342,
+        "width": 37,
+        "hits": [
+          0.24074074074074073,
+          0.5185185185185185
+        ]
+      }
+    ],
+    "np_time": 1.9
+  },
+  {
+    "id": "jalter",
+    "blast": {
+      "power": 42,
+      "radius": 195,
+      "offset": 190,
+      "times": [
+        0.5333333333333333,
+        0.9333333333333333
+      ]
+    },
+    "name": "黑贞德",
+    "title": "贞德〔Alter〕",
+    "role": "AVENGER",
+    "weapon": "arm_point",
+    "covers": [
+      "banner"
+    ],
+    "weaponName": "突刺武器",
+    "hp": 108,
+    "attack": 22,
+    "speed": 190,
+    "delay": 0.86,
+    "contact": 0.46938775510204084,
+    "charge": 3.25,
+    "np": "咆哮吧，吾之愤怒",
+    "subtitle": "LA GRONDEMENT DU HAINE",
+    "passive": "龙之魔女",
+    "perk": "宝具伤害",
+    "rate": 8,
+    "accent": "#ff99bc",
+    "demo": "卷旗突刺",
+    "about": "旗枪向前疾刺，贯穿整列敌人。强化后可刻下龙印并引燃黑炎。",
+    "special": "向前方降下黑桩与红莲之火，两段共 42 倍伤害。对首领按 95% 结算，单次最多破一条血。",
+    "order": [
+      0
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "point",
+        "weights": [
+          1.0
+        ],
+        "hits": [
+          0.46938775510204084
+        ]
+      }
+    ],
+    "np_time": 2.0
+  },
+  {
+    "id": "nobu",
+    "blast": {
+      "power": 36,
+      "radius": 124,
+      "times": [
+        0.6833333333333333,
+        0.8,
+        0.9166666666666666
+      ]
+    },
+    "name": "织田信长",
+    "title": "织田信长〔复仇者〕",
+    "role": "AVENGER",
+    "weapon": "arm_match",
+    "covers": [
+      "gun"
+    ],
+    "weaponName": "特殊·刀铳",
+    "hp": 102,
+    "attack": 21,
+    "speed": 188,
+    "delay": 0.8,
+    "contact": 0.40425531914893614,
+    "charge": 3.15,
+    "np": "三千世界",
+    "subtitle": "T H R E E   L I N E   F O R M A T I O N",
+    "passive": "天下布武",
+    "perk": "刀铳伤害",
+    "rate": 5,
+    "accent": "#ff9866",
+    "demo": "刀斩与火绳枪",
+    "about": "两次刀斩后拔出火绳枪射击，随即抛枪。刀与铳共享一次强化。",
+    "special": "展开三列火绳枪，三轮齐射共造成 36 倍伤害。多段共用首领伤害上限。",
+    "order": [
+      0,
+      0,
+      1
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "blade",
+        "weights": [
+          1.0
+        ],
+        "hits": [
+          0.40425531914893614
+        ]
+      },
+      {
+        "m": "shoot",
+        "base": "bow",
+        "weights": [
+          1.0
+        ],
+        "period": 1.5,
+        "reach": 450,
+        "width": 26,
+        "hits": [
+          0.35555555555555557
+        ]
+      }
+    ],
+    "np_time": 1.85
+  },
+  {
+    "id": "mash",
+    "name": "玛修",
+    "title": "玛修·基列莱特",
+    "role": "SHIELDER",
+    "hp": 146,
+    "attack": 21,
+    "speed": 179,
+    "charge": 3.4,
+    "blast": {
+      "power": 30,
+      "radius": 202,
+      "offset": 102,
+      "times": [
+        0.9
+      ]
+    },
+    "np": "已然遥远的理想之城",
+    "subtitle": "L O R D   C A M E L O T",
+    "passive": "守护之盾",
+    "perk": "防御力",
+    "rate": 3,
+    "accent": "#d3b8ff",
+    "demo": "盾推与横扫",
+    "about": "两次盾推接半圆横扫。停步 0.25 秒后短暂架盾，格挡正面飞弹或杂兵冲锋。",
+    "special": "落盾冲击造成 30 倍伤害。身前立墙 3 秒，阻挡普通飞弹和杂兵冲锋。",
+    "weapon": "arm_shield",
+    "covers": [
+      "ward"
+    ],
+    "weaponName": "特殊·大盾",
+    "order": [
+      0,
+      0,
+      1
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "heavy",
+        "weights": [
+          1.0
+        ],
+        "reach": 116,
+        "width": 106,
+        "push": 45,
+        "hits": [
+          0.2777777777777778
+        ]
+      },
+      {
+        "m": "sweep",
+        "base": "heavy",
+        "weights": [
+          1.0
+        ],
+        "reach": 144,
+        "width": 180,
+        "push": 36,
+        "hits": [
+          0.3181818181818182
+        ]
+      }
+    ],
+    "delay": 1.2,
+    "contact": 0.2777777777777778,
+    "np_time": 2.8
+  },
+  {
+    "id": "scathach",
+    "name": "斯卡哈",
+    "title": "斯卡哈",
+    "role": "LANCER",
+    "hp": 110,
+    "attack": 22,
+    "speed": 200,
+    "charge": 3.1,
+    "blast": {
+      "power": 41,
+      "radius": 72,
+      "offset": 0,
+      "times": [
+        0.5166666666666667,
+        1.2166666666666666
+      ]
+    },
+    "np": "贯穿死翔之枪",
+    "subtitle": "G A E   B O L G   A L T E R N A T I V E",
+    "passive": "魔境之智",
+    "perk": "武器伤害",
+    "rate": 4,
+    "accent": "#ff7495",
+    "demo": "长刺与滚花",
+    "about": "两次长枪直刺接一轮滚花，三段环扫后击退附近敌人。",
+    "special": "先刺定身，再跃起投出魔枪。两段共 41 倍伤害，强敌不受定身影响。",
+    "weapon": "arm_lance",
+    "covers": [
+      "katana"
+    ],
+    "weaponName": "长枪",
+    "order": [
+      0,
+      0,
+      1
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "lance",
+        "weights": [
+          1.0
+        ],
+        "hits": [
+          0.37777777777777777
+        ]
+      },
+      {
+        "m": "spin",
+        "base": "lance",
+        "weights": [
+          0.28,
+          0.28,
+          0.44
+        ],
+        "period": 1.5,
+        "shape": "circle",
+        "reach": 145,
+        "push": 31,
+        "hits": [
+          0.24731182795698925,
+          0.4731182795698925,
+          0.7096774193548387
+        ]
+      }
+    ],
+    "delay": 1,
+    "contact": 0.37777777777777777,
+    "np_time": 2.066666666666667
+  },
+  {
+    "id": "lancelot",
+    "name": "兰斯洛特",
+    "title": "兰斯洛特〔狂战士〕",
+    "role": "BERSERKER",
+    "hp": 125,
+    "attack": 23,
+    "speed": 183,
+    "charge": 2.9,
+    "blast": {
+      "power": 42,
+      "radius": 192,
+      "offset": 124,
+      "times": [
+        1.05,
+        1.3
+      ]
+    },
+    "np": "无毁的湖光",
+    "subtitle": "A R O N D I G H T",
+    "passive": "无穷的武练",
+    "perk": "近战伤害",
+    "rate": 4,
+    "accent": "#b5abff",
+    "demo": "巨型横扫",
+    "about": "双手蓄势，以长棍横扫身前。攻击间隔较长，棍身扫过的敌人各受一次重击。",
+    "special": "长棍震裂前方地面，两段共 42 倍伤害。",
+    "weapon": "arm_heavy",
+    "covers": [],
+    "weaponName": "特大武器·长棍",
+    "order": [
+      0,
+      0,
+      0
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "staff",
+        "hits": [
+          0.49137931034482757
+        ],
+        "weights": [
+          1
+        ]
+      }
+    ],
+    "delay": 1.8,
+    "contact": 0.49137931034482757,
+    "np_time": 2.1
+  },
+  {
+    "id": "medusa",
+    "name": "美杜莎",
+    "title": "美杜莎",
+    "role": "RIDER",
+    "hp": 104,
+    "attack": 22,
+    "speed": 209,
+    "charge": 3.2,
+    "blast": {
+      "power": 39,
+      "radius": 86,
+      "offset": 0,
+      "times": [
+        1.3166666666666667
+      ]
+    },
+    "np": "骑英之缰绳",
+    "subtitle": "B E L L E R O P H O N",
+    "passive": "怪力",
+    "perk": "武器伤害",
+    "rate": 4,
+    "accent": "#d3a2ff",
+    "demo": "反握双楔",
+    "about": "反握两把锁链短楔，先后交叉切入。两击各承担一半伤害。",
+    "special": "唤出天马，沿瞄准方向突进。冲击路径造成 39 倍伤害，落地短暂无敌。",
+    "weapon": "arm_medusa",
+    "covers": [
+      "twins"
+    ],
+    "weaponName": "单手剑·双持",
+    "order": [
+      0
+    ],
+    "moves": [
+      {
+        "m": "strike",
+        "base": "blade",
+        "weights": [
+          0.5,
+          0.5
+        ],
+        "width": 123,
+        "hits": [
+          0.2727272727272727,
+          0.509090909090909
+        ]
+      }
+    ],
+    "delay": 0.8,
+    "contact": 0.2727272727272727,
+    "np_time": 2.4166666666666665
+  }
+]

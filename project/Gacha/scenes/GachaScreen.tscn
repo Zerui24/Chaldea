@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Gacha/scripts/screen.gd" id="1_y4qk1"]
+
+[node name="GachaScreen" type="Node2D" unique_id=1999268994]
+script = ExtResource("1_y4qk1")

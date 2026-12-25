@@ -1,0 +1,37 @@
+{
+  "cards": [
+    {
+      "id": "0290_04",
+      "collection_no": 290,
+      "servant_id": 104500,
+      "name_zh": "巴御前（泳装）",
+      "display_name": "巴御前",
+      "name_en": "Tomoe Gozen (Saber)",
+      "class": "Saber",
+      "rarity": 4,
+      "ascension": 4,
+      "art": "cards/0290/04_full.png",
+      "frame": "frames/Saber_4.png",
+      "back": "backs/Gold_Saber.png",
+      "layout": {
+        "card_size": [
+          512,
+          875
+        ],
+        "art_size": [
+          512,
+          724
+        ],
+        "art_offset": [
+          0,
+          26
+        ]
+      },
+      "base_stats": {
+        "level": 80,
+        "atk": 9544,
+        "hp": 12233
+      }
+    }
+  ]
+}
