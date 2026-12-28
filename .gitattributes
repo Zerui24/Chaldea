@@ -6,3 +6,4 @@
 *.html text eol=lf
 *.css text eol=lf
 /downloads export-ignore
+mirrors export-ignore

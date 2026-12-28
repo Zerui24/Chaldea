@@ -1,14 +1,121 @@
 <!doctype html>
 <html lang="zh-CN">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>人理修复 · 第一部 ｜ Windows 下载</title>
-<style>html{background:#0c1125;color:#f5ead4;font:17px/1.7 system-ui,sans-serif}main{max-width:860px;margin:3rem auto;padding:0 20px}a{color:#f2cb87}img{width:100%;border:1px solid #c89c52;border-radius:10px}h1{font-family:serif}nav{color:#dec99c}li{margin:.7em 0}</style>
-<main><nav>第一部　／　Windows 64 位　／　v0.42.1</nav><h1>人理修复</h1>
-<ol><li>第一次玩请先<a href="https://github.com/Zerui24/Chaldea/releases/download/v0.42.0/Chaldea-v0.42.0-Win64.zip">下载 v0.42.0 基础游戏</a> 并完整解压。已有这版的玩家可跳过此步。</li>
-<li><a href="https://raw.githubusercontent.com/Zerui24/Chaldea/gh-pages/downloads/Chaldea-v0.42.1-from-v0.42.0.zip">下载 v0.42.1 升级补丁</a>，将补丁和基础游戏的 Chaldea 文件夹合并，替换同名文件。</li>
-<li>打开 Chaldea.exe，确认右下角的版本号为 v0.42.1。</li></ol>
-<p>想试全部从者，请打开「设置 → 测试与演练 → 临时测试档 → 一键解锁」。退出后恢复正式进度。</p>
-<img src="images/menu.png" alt="人理修复第一部主菜单">
-<p><a href="https://github.com/Zerui24/Chaldea/issues/new?title=%5Bv0.42.1%5D%20&amp;body=%E6%B8%B8%E6%88%8F%E7%89%88%E6%9C%AC%E3%80%80v0.42.1%20%C2%B7%20Windows%2064%20%E4%BD%8D%0A%0A%23%23%23%20%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%8C%E6%88%96%E4%BD%A0%E6%83%B3%E6%94%B9%E8%BF%9B%E4%BB%80%E4%B9%88%EF%BC%9F%0A%0A%0A%23%23%23%20%E6%80%8E%E6%A0%B7%E8%83%BD%E5%86%8D%E9%81%87%E5%88%B0%E5%AE%83%EF%BC%9F%0A%0A%E4%BB%8E%E8%80%85%E3%80%81%E5%85%B3%E5%8D%A1%E3%80%81%E6%AD%A3%E5%BC%8F%E6%A1%A3%E6%88%96%E4%B8%B4%E6%97%B6%E6%B5%8B%E8%AF%95%E6%A1%A3%E3%80%81%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4%0A%0A%23%23%23%20%E5%B8%8C%E6%9C%9B%E7%9C%8B%E5%88%B0%E7%9A%84%E6%95%88%E6%9E%9C%0A%0A%0A%23%23%23%20%E8%A1%A5%E5%85%85%E4%BF%A1%E6%81%AF%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%0A%0AWindows%20%E7%89%88%E6%9C%AC%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E7%9F%AD%E8%A7%86%E9%A2%91%E3%80%82%E8%AF%B7%E9%81%AE%E4%BD%8F%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82">反馈游戏问题与建议</a></p>
-</main></html>
+<title>人理修复 · 第一部 ｜ Windows 版下载</title>
+<meta name="description" content="《人理修复》第一部 v0.42.1。下载 Windows 64 位完整版或旧版补丁，查看操作、试玩指南和问题反馈。">
+<meta name="theme-color" content="#0a1125">
+<meta property="og:title" content="人理修复 · 第一部 ｜ v0.42.1">
+<meta property="og:description" content="九位从者，上中下三篇。Windows 64 位，下载解压即可离线游玩。">
+<meta property="og:image" content="https://zerui24.github.io/Chaldea/images/menu.png">
+<meta property="og:url" content="https://zerui24.github.io/Chaldea/">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css?v=421">
+<link rel="preload" as="image" href="images/sky.png">
+<script defer src="bundle.js?v=421"></script>
+<script defer src="game.js?v=421"></script>
+</head>
+<body id="top">
+<a class="skip" href="#download">前往游戏下载</a>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="ornament" viewBox="0 0 32 32"><path d="M16 0l3.7 12.3L32 16l-12.3 3.7L16 32l-3.7-12.3L0 16l12.3-3.7z" fill="currentColor"/><path d="M16 4L28 16 16 28 4 16Z" fill="none" stroke="currentColor"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M10 13a4.5 4.5 0 0 0 6 .4l4-4a4 4 0 0 0-6-6l-2 2M14 11a4.5 4.5 0 0 0-6-.4l-4 4a4 4 0 0 0 6 6l2-2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img width="36" height="36" src="images/icon.png" alt=""><span>人理修复</span></a>
+    <nav aria-label="页面导航"><a href="#guide">试玩指南</a><a href="#update">版本更新</a><a href="#feedback">问题反馈</a></nav>
+    <button class="copy" type="button" id="copy"><svg aria-hidden="true"><use href="#share"/></svg><span aria-live="polite">复制链接</span></button>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+  <div class="wrap hero-grid">
+    <div class="intro">
+      <div class="eyebrow"><svg aria-hidden="true"><use href="#ornament"/></svg>第一部 <i></i> 上篇 · 中篇 · 下篇</div>
+      <h1 id="name">人理修复</h1>
+      <p class="pitch">与九位从者并肩作战。穿过敌潮，组合礼装，<br class="wide">在关键时刻释放宝具。</p>
+      <div class="version"><span>v0.42.1 正式版</span><i></i> Windows 64 位 <i></i> 离线游玩</div>
+      <div class="downloads" id="download">
+        <button class="action" type="button" id="full">
+          <svg aria-hidden="true"><use href="#down"/></svg><strong>下载完整版</strong><span>448 MiB</span>
+        </button>
+        <a class="patch" href="downloads/Chaldea-v0.42.1-from-v0.42.0.zip" download><strong>旧版补丁</strong><span>93 MiB</span></a>
+      </div>
+      <p class="note">完整解压后运行 <b>Chaldea.exe</b>。补丁仅适用于 v0.42.0。</p>
+      <div class="transfer" id="transfer" hidden>
+        <div class="track"><span id="state" role="status">准备下载</span><button type="button" id="cancel">取消</button></div>
+        <progress id="progress" max="100" value="0" aria-label="下载进度"></progress>
+        <a id="save" hidden>保存已验证的 ZIP</a>
+        <a id="help" href="#manual" hidden>查看备用下载方法</a>
+      </div>
+      <noscript>请启用 JavaScript 下载完整版，或使用<a href="#manual">备用下载方法</a>。</noscript>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="deck"><img src="images/star.png" alt=""><img src="images/star.png" alt=""><img src="images/star.png" alt=""></div>
+      <svg class="spark s1"><use href="#ornament"/></svg>
+      <svg class="spark s2"><use href="#ornament"/></svg>
+      <svg class="spark s3"><use href="#ornament"/></svg>
+    </div>
+  </div>
+</section>
+<section class="guide wrap" id="guide" aria-label="游戏画面和试玩指南">
+  <div class="gallery">
+    <div class="scene">
+      <button type="button" id="enlarge" aria-label="放大当前游戏截图">
+        <img id="shot" src="images/battle.png" alt="兰斯洛特挥动长棍横扫敌群" width="1152" height="648">
+        <span><svg aria-hidden="true"><use href="#arrow"/></svg></span>
+      </button>
+    </div>
+    <div class="choices" role="group" aria-label="切换游戏截图">
+      <button type="button" data-image="battle.png" data-alt="兰斯洛特挥动长棍横扫敌群" aria-pressed="true">战斗</button>
+      <button type="button" data-image="menu.png" data-alt="主菜单和星辉典藏" aria-pressed="false">主菜单</button>
+      <button type="button" data-image="enemy-59.jpg" data-alt="图鉴第 59 号乌修穆伽尔，掉落原初的胎毛" aria-pressed="false">敌人图鉴</button>
+      <button type="button" data-image="material.jpg" data-alt="素材仓库中原初的胎毛来源和掉率" aria-pressed="false">素材仓库</button>
+    </div>
+  </div>
+  <div class="guide-info">
+    <h2><svg aria-hidden="true"><use href="#ornament"/></svg>试玩指南</h2>
+    <p>从「开始游戏」出发，玛修会陪你打第一局。想直接试其他从者，可以使用临时测试档。</p>
+    <div class="test"><strong>设置 → 测试与演练 → 临时测试档 → 一键解锁</strong>
+      <p>临时开放全部战斗从者、章节、礼装和天赋。退出测试档或关闭游戏后，正式进度会恢复。</p>
+    </div>
+    <dl>
+      <div><dt><kbd>WASD</kbd> 或方向键</dt><dd>移动，角色自动攻击</dd></div>
+      <div><dt><kbd>空格</kbd></dt><dd>瞄准宝具，再按空格或左键释放</dd></div>
+      <div><dt><kbd>Esc</kbd>　<kbd>F</kbd>　<kbd>F11</kbd></dt><dd>暂停或返回、变速、切换全屏</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="wrap updates" id="update" aria-labelledby="changeTitle">
+  <h2 id="changeTitle"><svg aria-hidden="true"><use href="#ornament"/></svg>本版更新 <small>v0.42.1</small></h2>
+  <div class="changes">
+    <div><h3>召唤音乐</h3><p>主菜单、从者召唤和礼装召唤共用新曲。开包、查看结果和返回主页时，音乐会连续播放。</p></div>
+    <div><h3>图鉴与工坊</h3><p>点击玛修的头部或书本，听听她的回应。图鉴和工坊可以互相直达，各自保留独立的音乐。</p></div>
+    <div><h3>第七章掉落</h3><p>图鉴第 59 号乌修穆伽尔掉落原初的胎毛，普通 2%，精英 15%。强化缺少胎毛时，旧黑兽脂可等量抵扣。</p></div>
+  </div>
+</section>
+<section class="wrap faq" aria-label="常见问题">
+  <details id="install"><summary>如何安装、升级和保留存档？</summary><div>
+    <p>第一次玩，请将完整 ZIP 解压到新目录，保留 <code>Chaldea.pck</code> 和 <code>resources</code>，运行 <code>Chaldea/Chaldea.exe</code>，右下角应显示 v0.42.1。无需安装 Godot，显卡驱动需支持 OpenGL 3.3。Windows 程序未签名。</p>
+    <p>已有 v0.42.0 的玩家可以只下载补丁。先关闭游戏，复制一份游戏目录，将补丁里的 Chaldea 文件夹与副本合并，替换同名文件。</p>
+    <p>正式版沿用旧存档。建议提前备份 <code>%APPDATA%\ChaldeaSurvival</code>。图鉴试玩 10、10.1 和 11 的进度独立保存。</p>
+  </div></details>
+  <details id="manual"><summary>下载中断或无法保存时怎么办？</summary><div>
+    <p>下载时请保持本页打开。中断后再次点击下载，会复用本页已校验的部分。建议在 Windows 上使用新版 Edge 或 Chrome。</p>
+    <p>也可分别下载 <a href="https://github.com/Zerui24/Chaldea/releases/download/v0.42.0/Chaldea-v0.42.0-Win64.zip">v0.42.0 基础游戏</a> 和 <a href="https://raw.githubusercontent.com/Zerui24/Chaldea/b0781525370e6f9413a7995e54df0aee319f7b2e/downloads/Chaldea-v0.42.1-from-v0.42.0.zip">v0.42.1 补丁</a>，完整解压基础游戏，再将补丁的 Chaldea 文件夹合并进去。</p>
+    <p><a href="SHA256SUMS.txt" target="_blank" rel="noopener">查看文件校验值（SHA-256）</a></p>
+  </div></details>
+</section>
+<section class="wrap feedback" id="feedback">
+  <div><h2>遇到问题，或有新点子？</h2><p>告诉我们你用的从者、关卡和操作步骤。GitHub 反馈会公开显示，请遮住个人信息。没有账号也可以把截图发给分享链接的朋友。</p></div>
+  <a class="outline" href="https://github.com/Zerui24/Chaldea/issues/new?title=%5Bv0.42.1%5D%20&amp;body=%E6%B8%B8%E6%88%8F%E7%89%88%E6%9C%AC%E3%80%80v0.42.1%20%C2%B7%20Windows%2064%20%E4%BD%8D%0A%0A%23%23%23%20%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%8C%E6%88%96%E4%BD%A0%E6%83%B3%E6%94%B9%E8%BF%9B%E4%BB%80%E4%B9%88%EF%BC%9F%0A%0A%0A%23%23%23%20%E6%80%8E%E6%A0%B7%E8%83%BD%E5%86%8D%E9%81%87%E5%88%B0%E5%AE%83%EF%BC%9F%0A%0A%E4%BB%8E%E8%80%85%E3%80%81%E5%85%B3%E5%8D%A1%E3%80%81%E6%AD%A3%E5%BC%8F%E6%A1%A3%E6%88%96%E4%B8%B4%E6%97%B6%E6%B5%8B%E8%AF%95%E6%A1%A3%E3%80%81%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4%0A%0A%23%23%23%20%E5%B8%8C%E6%9C%9B%E7%9C%8B%E5%88%B0%E7%9A%84%E6%95%88%E6%9E%9C%0A%0A%0A%23%23%23%20%E8%A1%A5%E5%85%85%E4%BF%A1%E6%81%AF%EF%BC%88%E9%80%89%E5%A1%AB%EF%BC%89%0A%0AWindows%20%E7%89%88%E6%9C%AC%E3%80%81%E6%88%AA%E5%9B%BE%E6%88%96%E7%9F%AD%E8%A7%86%E9%A2%91%E3%80%82%E8%AF%B7%E9%81%AE%E4%BD%8F%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E3%80%82" target="_blank" rel="noopener noreferrer">在 GitHub 反馈 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</section>
+</main>
+<footer class="wrap"><span>人理修复　·　第一部</span><a href="#top">返回顶部 ↑</a></footer>
+<dialog id="lightbox" aria-label="游戏截图"><form method="dialog"><button aria-label="关闭大图">×</button></form><img src="images/battle.png" alt="" id="zoom"></dialog>
+</body></html>
